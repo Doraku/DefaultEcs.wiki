@@ -1,20 +1,20 @@
 <a name='contents'></a>
 # Contents [#](#contents 'Go To Here')
 
-- [ComponentAddedMessage\`1](#T-DefaultEcs-Message-ComponentAddedMessage`1 'DefaultEcs.Message.ComponentAddedMessage`1')
-  - [Entity](#F-DefaultEcs-Message-ComponentAddedMessage`1-Entity 'DefaultEcs.Message.ComponentAddedMessage`1.Entity')
-- [ComponentRemovedMessage\`1](#T-DefaultEcs-Message-ComponentRemovedMessage`1 'DefaultEcs.Message.ComponentRemovedMessage`1')
-  - [Entity](#F-DefaultEcs-Message-ComponentRemovedMessage`1-Entity 'DefaultEcs.Message.ComponentRemovedMessage`1.Entity')
+- [ComponentAddedMessage\<T>](#T-DefaultEcs-Message-ComponentAddedMessage<T> 'DefaultEcs.Message.ComponentAddedMessage<T>')
+  - [Entity](#F-DefaultEcs-Message-ComponentAddedMessage<T>-Entity 'DefaultEcs.Message.ComponentAddedMessage<T>.Entity')
+- [ComponentRemovedMessage\<T>](#T-DefaultEcs-Message-ComponentRemovedMessage<T> 'DefaultEcs.Message.ComponentRemovedMessage<T>')
+  - [Entity](#F-DefaultEcs-Message-ComponentRemovedMessage<T>-Entity 'DefaultEcs.Message.ComponentRemovedMessage<T>.Entity')
 - [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity')
   - [Dispose()](#M-DefaultEcs-Entity-Dispose 'DefaultEcs.Entity.Dispose')
   - [Equals(other)](#M-DefaultEcs-Entity-Equals-DefaultEcs-Entity- 'DefaultEcs.Entity.Equals(DefaultEcs.Entity)')
   - [Equals(obj)](#M-DefaultEcs-Entity-Equals-System-Object- 'DefaultEcs.Entity.Equals(System.Object)')
-  - [Get\`\`1()](#M-DefaultEcs-Entity-Get``1 'DefaultEcs.Entity.Get``1')
+  - [Get\<T>()](#M-DefaultEcs-Entity-Get<T> 'DefaultEcs.Entity.Get<T>')
   - [GetHashCode()](#M-DefaultEcs-Entity-GetHashCode 'DefaultEcs.Entity.GetHashCode')
-  - [Has\`\`1()](#M-DefaultEcs-Entity-Has``1 'DefaultEcs.Entity.Has``1')
-  - [Remove\`\`1()](#M-DefaultEcs-Entity-Remove``1 'DefaultEcs.Entity.Remove``1')
-  - [Set\`\`1(component)](#M-DefaultEcs-Entity-Set``1-``0@- 'DefaultEcs.Entity.Set``1(``0@)')
-  - [SetSameAs\`\`1(reference)](#M-DefaultEcs-Entity-SetSameAs``1-DefaultEcs-Entity@- 'DefaultEcs.Entity.SetSameAs``1(DefaultEcs.Entity@)')
+  - [Has\<T>()](#M-DefaultEcs-Entity-Has<T> 'DefaultEcs.Entity.Has<T>')
+  - [Remove\<T>()](#M-DefaultEcs-Entity-Remove<T> 'DefaultEcs.Entity.Remove<T>')
+  - [Set\<T>(component)](#M-DefaultEcs-Entity-Set<T>-T- 'DefaultEcs.Entity.Set<T>(T)')
+  - [SetSameAs\<T>(reference)](#M-DefaultEcs-Entity-SetSameAs<T>-DefaultEcs-Entity@- 'DefaultEcs.Entity.SetSameAs<T>(DefaultEcs.Entity@)')
 - [EntityCreatedMessage](#T-DefaultEcs-Message-EntityCreatedMessage 'DefaultEcs.Message.EntityCreatedMessage')
   - [Entity](#F-DefaultEcs-Message-EntityCreatedMessage-Entity 'DefaultEcs.Message.EntityCreatedMessage.Entity')
 - [EntityDisposedMessage](#T-DefaultEcs-Message-EntityDisposedMessage 'DefaultEcs.Message.EntityDisposedMessage')
@@ -26,27 +26,27 @@
 - [EntitySetExtension](#T-DefaultEcs-EntitySetExtension 'DefaultEcs.EntitySetExtension')
   - [CopyEntities(entitySet)](#M-DefaultEcs-EntitySetExtension-CopyEntities-DefaultEcs-EntitySet- 'DefaultEcs.EntitySetExtension.CopyEntities(DefaultEcs.EntitySet)')
   - [CopyEntitiesTo(entitySet,destination)](#M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span{DefaultEcs-Entity}- 'DefaultEcs.EntitySetExtension.CopyEntitiesTo(DefaultEcs.EntitySet,System.Span{DefaultEcs.Entity})')
-- [SubscribeAction\`1](#T-DefaultEcs-SubscribeAction`1 'DefaultEcs.SubscribeAction`1')
+- [SubscribeAction\<T>](#T-DefaultEcs-SubscribeAction<T> 'DefaultEcs.SubscribeAction<T>')
 - [World](#T-DefaultEcs-World 'DefaultEcs.World')
   - [#ctor(maxEntityCount)](#M-DefaultEcs-World-#ctor-System-Int32- 'DefaultEcs.World.#ctor(System.Int32)')
   - [MaxEntityCount](#F-DefaultEcs-World-MaxEntityCount 'DefaultEcs.World.MaxEntityCount')
-  - [AddComponentType\`\`1(maxComponentCount)](#M-DefaultEcs-World-AddComponentType``1-System-Int32- 'DefaultEcs.World.AddComponentType``1(System.Int32)')
+  - [AddComponentType\<T>(maxComponentCount)](#M-DefaultEcs-World-AddComponentType<T>-System-Int32- 'DefaultEcs.World.AddComponentType<T>(System.Int32)')
   - [CreateEntity()](#M-DefaultEcs-World-CreateEntity 'DefaultEcs.World.CreateEntity')
   - [Dispose()](#M-DefaultEcs-World-Dispose 'DefaultEcs.World.Dispose')
-  - [GetAllComponents\`\`1()](#M-DefaultEcs-World-GetAllComponents``1 'DefaultEcs.World.GetAllComponents``1')
+  - [GetAllComponents\<T>()](#M-DefaultEcs-World-GetAllComponents<T> 'DefaultEcs.World.GetAllComponents<T>')
   - [GetAllEntity()](#M-DefaultEcs-World-GetAllEntity 'DefaultEcs.World.GetAllEntity')
-  - [GetEntityWith\`\`1()](#M-DefaultEcs-World-GetEntityWith``1 'DefaultEcs.World.GetEntityWith``1')
-  - [GetEntityWith\`\`2()](#M-DefaultEcs-World-GetEntityWith``2 'DefaultEcs.World.GetEntityWith``2')
-  - [GetEntityWith\`\`3()](#M-DefaultEcs-World-GetEntityWith``3 'DefaultEcs.World.GetEntityWith``3')
-  - [GetEntityWith\`\`4()](#M-DefaultEcs-World-GetEntityWith``4 'DefaultEcs.World.GetEntityWith``4')
-  - [Publish\`\`1(arg)](#M-DefaultEcs-World-Publish``1-``0@- 'DefaultEcs.World.Publish``1(``0@)')
-  - [Subscribe\`\`1(action)](#M-DefaultEcs-World-Subscribe``1-DefaultEcs-SubscribeAction{``0}- 'DefaultEcs.World.Subscribe``1(DefaultEcs.SubscribeAction{``0})')
+  - [GetEntityWith\<T>()](#M-DefaultEcs-World-GetEntityWith<T> 'DefaultEcs.World.GetEntityWith<T>')
+  - [GetEntityWith\<T1, T2>()](#M-DefaultEcs-World-GetEntityWith<T2> 'DefaultEcs.World.GetEntityWith<T1, T2>')
+  - [GetEntityWith\<T1, T2, T3>()](#M-DefaultEcs-World-GetEntityWith<T3> 'DefaultEcs.World.GetEntityWith<T1, T2, T3>')
+  - [GetEntityWith\<T1, T2, T3, T4>()](#M-DefaultEcs-World-GetEntityWith<T4> 'DefaultEcs.World.GetEntityWith<T1, T2, T3, T4>')
+  - [Publish\<T>(arg)](#M-DefaultEcs-World-Publish<T>-T- 'DefaultEcs.World.Publish<T>(T)')
+  - [Subscribe\<T>(action)](#M-DefaultEcs-World-Subscribe<T>-DefaultEcs-SubscribeAction<T>- 'DefaultEcs.World.Subscribe<T>(DefaultEcs.SubscribeAction<T>)')
 
 <a name='assembly'></a>
 # DefaultEcs [#](#assembly 'Go To Here') [=](#contents 'Back To Contents')
 
-<a name='T-DefaultEcs-Message-ComponentAddedMessage`1'></a>
-## ComponentAddedMessage\`1 [#](#T-DefaultEcs-Message-ComponentAddedMessage`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-DefaultEcs-Message-ComponentAddedMessage<T>'></a>
+## ComponentAddedMessage\<T> [#](#T-DefaultEcs-Message-ComponentAddedMessage<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -62,15 +62,15 @@ Message sent when the component of type `T` is setted on an [Entity](#T-DefaultE
 | ---- | ----------- |
 | T | The type of the component. |
 
-<a name='F-DefaultEcs-Message-ComponentAddedMessage`1-Entity'></a>
-### Entity `constants` [#](#F-DefaultEcs-Message-ComponentAddedMessage`1-Entity 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-DefaultEcs-Message-ComponentAddedMessage<T>-Entity'></a>
+### Entity `constants` [#](#F-DefaultEcs-Message-ComponentAddedMessage<T>-Entity 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
 The [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') on which the component was setted.
 
-<a name='T-DefaultEcs-Message-ComponentRemovedMessage`1'></a>
-## ComponentRemovedMessage\`1 [#](#T-DefaultEcs-Message-ComponentRemovedMessage`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-DefaultEcs-Message-ComponentRemovedMessage<T>'></a>
+## ComponentRemovedMessage\<T> [#](#T-DefaultEcs-Message-ComponentRemovedMessage<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -86,8 +86,8 @@ Message sent when the component of type `T` is removed from an [Entity](#T-Defau
 | ---- | ----------- |
 | T | The type of the component. |
 
-<a name='F-DefaultEcs-Message-ComponentRemovedMessage`1-Entity'></a>
-### Entity `constants` [#](#F-DefaultEcs-Message-ComponentRemovedMessage`1-Entity 'Go To Here') [=](#contents 'Back To Contents')
+<a name='F-DefaultEcs-Message-ComponentRemovedMessage<T>-Entity'></a>
+### Entity `constants` [#](#F-DefaultEcs-Message-ComponentRemovedMessage<T>-Entity 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -155,8 +155,8 @@ true if obj and this instance are the same type and represent the same value; ot
 | ---- | ---- | ----------- |
 | obj | [System.Object](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Object 'System.Object') | The object to compare with the current instance. |
 
-<a name='M-DefaultEcs-Entity-Get``1'></a>
-### Get\`\`1() `method` [#](#M-DefaultEcs-Entity-Get``1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-Entity-Get<T>'></a>
+### Get\<T>() `method` [#](#M-DefaultEcs-Entity-Get<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -199,8 +199,8 @@ A 32-bit signed integer that is the hash code for this instance.
 
 This method has no parameters.
 
-<a name='M-DefaultEcs-Entity-Has``1'></a>
-### Has\`\`1() `method` [#](#M-DefaultEcs-Entity-Has``1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-Entity-Has<T>'></a>
+### Has\<T>() `method` [#](#M-DefaultEcs-Entity-Has<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -226,12 +226,12 @@ This method has no parameters.
 | ---- | ----------- |
 | [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [World](#T-DefaultEcs-World 'DefaultEcs.World'). |
 
-<a name='M-DefaultEcs-Entity-Remove``1'></a>
-### Remove\`\`1() `method` [#](#M-DefaultEcs-Entity-Remove``1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-Entity-Remove<T>'></a>
+### Remove\<T>() `method` [#](#M-DefaultEcs-Entity-Remove<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
-Removes the component of type `T` on the current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). If current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') had a component of type `T`, a [ComponentRemovedMessage\`1](#T-DefaultEcs-Message-ComponentRemovedMessage`1 'DefaultEcs.Message.ComponentRemovedMessage`1') message is published.
+Removes the component of type `T` on the current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). If current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') had a component of type `T`, a [ComponentRemovedMessage\<T>](#T-DefaultEcs-Message-ComponentRemovedMessage<T> 'DefaultEcs.Message.ComponentRemovedMessage<T>') message is published.
 
 ##### Parameters
 
@@ -249,18 +249,18 @@ This method has no parameters.
 | ---- | ----------- |
 | [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Entity was not created from a [World](#T-DefaultEcs-World 'DefaultEcs.World'). |
 
-<a name='M-DefaultEcs-Entity-Set``1-``0@-'></a>
-### Set\`\`1(component) `method` [#](#M-DefaultEcs-Entity-Set``1-``0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-Entity-Set<T>-T-'></a>
+### Set\<T>(component) `method` [#](#M-DefaultEcs-Entity-Set<T>-T- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
-Sets the value of the component of type `T` on the current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). If current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') did not have a component of type `T`, a [ComponentAddedMessage\`1](#T-DefaultEcs-Message-ComponentAddedMessage`1 'DefaultEcs.Message.ComponentAddedMessage`1') message is published.
+Sets the value of the component of type `T` on the current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). If current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') did not have a component of type `T`, a [ComponentAddedMessage\<T>](#T-DefaultEcs-Message-ComponentAddedMessage<T> 'DefaultEcs.Message.ComponentAddedMessage<T>') message is published.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| component | [\`\`0@](#T-``0@ '``0@') | The value of the component. |
+| component | [T](#T-T 'T') | The value of the component. |
 
 ##### Generic Types
 
@@ -276,12 +276,12 @@ Sets the value of the component of type `T` on the current [Entity](#T-DefaultEc
 | [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | Max number of component of type `T` reached. |
 | [System.InvalidOperationException](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.InvalidOperationException 'System.InvalidOperationException') | The type of component `T` has not been added to the current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity')[World](#T-DefaultEcs-World 'DefaultEcs.World') yet. |
 
-<a name='M-DefaultEcs-Entity-SetSameAs``1-DefaultEcs-Entity@-'></a>
-### SetSameAs\`\`1(reference) `method` [#](#M-DefaultEcs-Entity-SetSameAs``1-DefaultEcs-Entity@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-Entity-SetSameAs<T>-DefaultEcs-Entity@-'></a>
+### SetSameAs\<T>(reference) `method` [#](#M-DefaultEcs-Entity-SetSameAs<T>-DefaultEcs-Entity@- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
-Sets the value of the component of type `T` on the current Entity to the same instance of an other [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). If current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') did not have a component of type `T`, a [ComponentAddedMessage\`1](#T-DefaultEcs-Message-ComponentAddedMessage`1 'DefaultEcs.Message.ComponentAddedMessage`1') message is published.
+Sets the value of the component of type `T` on the current Entity to the same instance of an other [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). If current [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') did not have a component of type `T`, a [ComponentAddedMessage\<T>](#T-DefaultEcs-Message-ComponentAddedMessage<T> 'DefaultEcs.Message.ComponentAddedMessage<T>') message is published.
 
 ##### Parameters
 
@@ -416,17 +416,17 @@ The [Array](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US
 
 ##### Summary
 
-Copies [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') of an [EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet') to a destination [Span\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span`1 'System.Span`1'). Passed parameter destination should be created with the correct length.
+Copies [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') of an [EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet') to a destination [Span\<T>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span<T> 'System.Span<T>'). Passed parameter destination should be created with the correct length.
 
 ##### Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | entitySet | [DefaultEcs.EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet') | The [EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet') from which to get [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). |
-| destination | [System.Span{DefaultEcs.Entity}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span 'System.Span{DefaultEcs.Entity}') | The [Span\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span`1 'System.Span`1') on which to copy [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). |
+| destination | [System.Span{DefaultEcs.Entity}](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span 'System.Span{DefaultEcs.Entity}') | The [Span\<T>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span<T> 'System.Span<T>') on which to copy [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). |
 
-<a name='T-DefaultEcs-SubscribeAction`1'></a>
-## SubscribeAction\`1 [#](#T-DefaultEcs-SubscribeAction`1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='T-DefaultEcs-SubscribeAction<T>'></a>
+## SubscribeAction\<T> [#](#T-DefaultEcs-SubscribeAction<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Namespace
 
@@ -434,7 +434,7 @@ DefaultEcs
 
 ##### Summary
 
-Encapsulates a method that has a single in parameter and does not return a value used for [Subscribe\`\`1](#M-DefaultEcs-World-Subscribe``1-DefaultEcs-SubscribeAction{``0}- 'DefaultEcs.World.Subscribe``1(DefaultEcs.SubscribeAction{``0})') method.
+Encapsulates a method that has a single in parameter and does not return a value used for [Subscribe\<T>](#M-DefaultEcs-World-Subscribe<T>-DefaultEcs-SubscribeAction<T>- 'DefaultEcs.World.Subscribe<T>(DefaultEcs.SubscribeAction<T>)') method.
 
 ##### Generic Types
 
@@ -473,8 +473,8 @@ Initializes a new instance of the [World](#T-DefaultEcs-World 'DefaultEcs.World'
 
 Gets the maximum number of [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') this [World](#T-DefaultEcs-World 'DefaultEcs.World') can create.
 
-<a name='M-DefaultEcs-World-AddComponentType``1-System-Int32-'></a>
-### AddComponentType\`\`1(maxComponentCount) `method` [#](#M-DefaultEcs-World-AddComponentType``1-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-AddComponentType<T>-System-Int32-'></a>
+### AddComponentType\<T>(maxComponentCount) `method` [#](#M-DefaultEcs-World-AddComponentType<T>-System-Int32- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -531,8 +531,8 @@ Cleans up all the components of existing [Entity](#T-DefaultEcs-Entity 'DefaultE
 
 This method has no parameters.
 
-<a name='M-DefaultEcs-World-GetAllComponents``1'></a>
-### GetAllComponents\`\`1() `method` [#](#M-DefaultEcs-World-GetAllComponents``1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-GetAllComponents<T>'></a>
+### GetAllComponents\<T>() `method` [#](#M-DefaultEcs-World-GetAllComponents<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -540,7 +540,7 @@ Gets all the component of a given type `T`.
 
 ##### Returns
 
-A [Span\`1](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span`1 'System.Span`1') pointing directly to the component values to edit them.
+A [Span\<T>](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US&k=k:System.Span<T> 'System.Span<T>') pointing directly to the component values to edit them.
 
 ##### Parameters
 
@@ -573,8 +573,8 @@ An [EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet').
 
 This method has no parameters.
 
-<a name='M-DefaultEcs-World-GetEntityWith``1'></a>
-### GetEntityWith\`\`1() `method` [#](#M-DefaultEcs-World-GetEntityWith``1 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-GetEntityWith<T>'></a>
+### GetEntityWith\<T>() `method` [#](#M-DefaultEcs-World-GetEntityWith<T> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -594,8 +594,8 @@ This method has no parameters.
 | ---- | ----------- |
 | T | A type of component needed. |
 
-<a name='M-DefaultEcs-World-GetEntityWith``2'></a>
-### GetEntityWith\`\`2() `method` [#](#M-DefaultEcs-World-GetEntityWith``2 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-GetEntityWith<T2>'></a>
+### GetEntityWith\<T1, T2>() `method` [#](#M-DefaultEcs-World-GetEntityWith<T2> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -616,8 +616,8 @@ This method has no parameters.
 | T1 | A type of component needed. |
 | T2 | A type of component needed. |
 
-<a name='M-DefaultEcs-World-GetEntityWith``3'></a>
-### GetEntityWith\`\`3() `method` [#](#M-DefaultEcs-World-GetEntityWith``3 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-GetEntityWith<T3>'></a>
+### GetEntityWith\<T1, T2, T3>() `method` [#](#M-DefaultEcs-World-GetEntityWith<T3> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -639,8 +639,8 @@ This method has no parameters.
 | T2 | A type of component needed. |
 | T3 | A type of component needed. |
 
-<a name='M-DefaultEcs-World-GetEntityWith``4'></a>
-### GetEntityWith\`\`4() `method` [#](#M-DefaultEcs-World-GetEntityWith``4 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-GetEntityWith<T4>'></a>
+### GetEntityWith\<T1, T2, T3, T4>() `method` [#](#M-DefaultEcs-World-GetEntityWith<T4> 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -663,8 +663,8 @@ This method has no parameters.
 | T3 | A type of component needed. |
 | T4 | A type of component needed. |
 
-<a name='M-DefaultEcs-World-Publish``1-``0@-'></a>
-### Publish\`\`1(arg) `method` [#](#M-DefaultEcs-World-Publish``1-``0@- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-Publish<T>-T-'></a>
+### Publish\<T>(arg) `method` [#](#M-DefaultEcs-World-Publish<T>-T- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
@@ -674,7 +674,7 @@ Publishes a `T` object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| arg | [\`\`0@](#T-``0@ '``0@') | The object to publish. |
+| arg | [T](#T-T 'T') | The object to publish. |
 
 ##### Generic Types
 
@@ -682,12 +682,12 @@ Publishes a `T` object.
 | ---- | ----------- |
 | T | The type of the object to publish. |
 
-<a name='M-DefaultEcs-World-Subscribe``1-DefaultEcs-SubscribeAction{``0}-'></a>
-### Subscribe\`\`1(action) `method` [#](#M-DefaultEcs-World-Subscribe``1-DefaultEcs-SubscribeAction{``0}- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-World-Subscribe<T>-DefaultEcs-SubscribeAction<T>-'></a>
+### Subscribe\<T>(action) `method` [#](#M-DefaultEcs-World-Subscribe<T>-DefaultEcs-SubscribeAction<T>- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
-Subscribes an [SubscribeAction\`1](#T-DefaultEcs-SubscribeAction`1 'DefaultEcs.SubscribeAction`1') to be called back when a `T` object is published.
+Subscribes an [SubscribeAction\<T>](#T-DefaultEcs-SubscribeAction<T> 'DefaultEcs.SubscribeAction<T>') to be called back when a `T` object is published.
 
 ##### Returns
 
@@ -697,7 +697,7 @@ An [IDisposable](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| action | [DefaultEcs.SubscribeAction{\`\`0}](#T-DefaultEcs-SubscribeAction{``0} 'DefaultEcs.SubscribeAction{``0}') | The delegate to be called back. |
+| action | [DefaultEcs.SubscribeAction\<T>](#T-DefaultEcs-SubscribeAction<T> 'DefaultEcs.SubscribeAction<T>') | The delegate to be called back. |
 
 ##### Generic Types
 
