@@ -46,7 +46,7 @@ DefaultEcs
 
 ##### Summary
 
-Represents an item in the [WorldId](#F-DefaultEcs-Entity-WorldId 'DefaultEcs.Entity.WorldId'). Only use [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') generated from the [CreateEntity](#M-DefaultEcs-World-CreateEntity 'DefaultEcs.World.CreateEntity') method.
+Represents an item in the [World](#T-DefaultEcs-World 'DefaultEcs.Entity.World'). Only use [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity') generated from the [CreateEntity](#M-DefaultEcs-World-CreateEntity 'DefaultEcs.World.CreateEntity') method.
 
 <a name='M-DefaultEcs-Entity-Dispose'></a>
 ### Dispose() `method` [#](#M-DefaultEcs-Entity-Dispose 'Go To Here') [=](#contents 'Back To Contents')
