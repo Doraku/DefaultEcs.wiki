@@ -21,7 +21,7 @@
   - [Without\<T>()](#M-DefaultEcs-EntitySetBuilder-Without<T> 'DefaultEcs.EntitySetBuilder.Without<T>')
 - [EntitySetExtension](#T-DefaultEcs-EntitySetExtension 'DefaultEcs.EntitySetExtension')
   - [CopyEntities(entitySet)](#M-DefaultEcs-EntitySetExtension-CopyEntities-DefaultEcs-EntitySet- 'DefaultEcs.EntitySetExtension.CopyEntities(DefaultEcs.EntitySet)')
-  - [CopyEntitiesTo(entitySet,destination)](#M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span{DefaultEcs-Entity}- 'DefaultEcs.EntitySetExtension.CopyEntitiesTo(DefaultEcs.EntitySet,System.Span{DefaultEcs.Entity})')
+  - [CopyEntitiesTo(entitySet,destination)](#M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span<DefaultEcs-Entity>- 'DefaultEcs.EntitySetExtension.CopyEntitiesTo(DefaultEcs.EntitySet,System.Span{DefaultEcs.Entity})')
 - [SubscribeAction\<T>](#T-DefaultEcs-SubscribeAction<T> 'DefaultEcs.SubscribeAction<T>')
 - [World](#T-DefaultEcs-World 'DefaultEcs.World')
   - [#ctor(maxEntityCount)](#M-DefaultEcs-World-#ctor-System-Int32- 'DefaultEcs.World.#ctor(System.Int32)')
@@ -385,8 +385,8 @@ The [Array](http://msdn.microsoft.com/query/dev14.query?appId=Dev14IDEF1&l=EN-US
 | ---- | ---- | ----------- |
 | entitySet | [DefaultEcs.EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet') | The [EntitySet](#T-DefaultEcs-EntitySet 'DefaultEcs.EntitySet') from which to get [Entity](#T-DefaultEcs-Entity 'DefaultEcs.Entity'). |
 
-<a name='M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span{DefaultEcs-Entity}-'></a>
-### CopyEntitiesTo(entitySet,destination) `method` [#](#M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span{DefaultEcs-Entity}- 'Go To Here') [=](#contents 'Back To Contents')
+<a name='M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span<DefaultEcs-Entity>-'></a>
+### CopyEntitiesTo(entitySet,destination) `method` [#](#M-DefaultEcs-EntitySetExtension-CopyEntitiesTo-DefaultEcs-EntitySet,System-Span<DefaultEcs-Entity>- 'Go To Here') [=](#contents 'Back To Contents')
 
 ##### Summary
 
