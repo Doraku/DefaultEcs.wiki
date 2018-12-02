@@ -346,7 +346,7 @@ Gets the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') contained i
 
 |   |   |
 | - | - |
-| **Returns** | A <see cref="T:System.ReadOnlySpan`1" /> of the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') contained in the current [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet'). |
+| **Returns** | A [System.ReadOnlySpan`1](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan`1 'System.ReadOnlySpan`1') of the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') contained in the current [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet'). |
 
 <a name='DefaultEcs-EntitySetBuilder'></a>
 ## EntitySetBuilder `type`
@@ -420,7 +420,7 @@ Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](#DefaultEcs-SubscribeAction&
 
 |   |   |
 | - | - |
-| **Returns** | An <see cref="T:System.IDisposable" /> object used to unsubscribe. |
+| **Returns** | An [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') object used to unsubscribe. |
 
 
 | Parameter name | Description |
@@ -444,7 +444,7 @@ Subscribes automatically methods of a Type marked with the [DefaultEcs.Subscribe
 
 |   |   |
 | - | - |
-| **Returns** | A <see cref="T:System.IDisposable" /> to unregister. |
+| **Returns** | A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister. |
 
 
 | Parameter name | Description |
@@ -468,7 +468,7 @@ Subscribes automatically methods of an instance and its Type marked with the [De
 
 |   |   |
 | - | - |
-| **Returns** | A <see cref="T:System.IDisposable" /> to unregister. |
+| **Returns** | A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister. |
 
 
 | Parameter name | Description |
@@ -488,7 +488,7 @@ Subscribes automatically methods of a Type marked with the [DefaultEcs.Subscribe
 
 |   |   |
 | - | - |
-| **Returns** | A <see cref="T:System.IDisposable" /> to unregister. |
+| **Returns** | A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister. |
 
 
 | Parameter name | Description |
@@ -551,7 +551,7 @@ Gets all the component of a given type [T](#DefaultEcs-World-GetAllComponents&lt
 
 |   |   |
 | - | - |
-| **Returns** | A <see cref="T:System.Span`1" /> pointing directly to the component values to edit them. |
+| **Returns** | A [System.Span`1](https://docs.microsoft.com/en-us/dotnet/api/System.Span`1 'System.Span`1') pointing directly to the component values to edit them. |
 
 <a name='DefaultEcs-World-GetAllEntities()'></a>
 ### GetAllEntities() `method`
@@ -637,7 +637,7 @@ Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](#DefaultEcs-SubscribeAction&
 
 |   |   |
 | - | - |
-| **Returns** | An <see cref="T:System.IDisposable" /> object used to unsubscribe. |
+| **Returns** | An [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') object used to unsubscribe. |
 
 
 | Parameter name | Description |
@@ -651,7 +651,7 @@ Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](#DefaultEcs-SubscribeAction&
 Provides a basic implementation of the [DefaultEcs.Serialization.ISerializer](#DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') interface using a binary format.
 <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream)'></a>
 ### Deserialize(System.IO.Stream) `method`
-Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance from the given <see cref="T:System.IO.Stream" />.
+Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 |   |   |
 | - | - |
@@ -660,7 +660,7 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> from which the data will be loaded. |
+| <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 
 
 | Exception type | Cause |
@@ -669,7 +669,7 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Deserialize(System.IO.Stream, DefaultEcs.World) `method`
-Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given <see cref="T:System.IO.Stream" /> into the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
+Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') into the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
 
 |   |   |
 | - | - |
@@ -678,7 +678,7 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> from which the data will be loaded. |
+| <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance on which the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will be created. |
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Read&lt;T&gt;(System-IO-Stream)'></a>
@@ -697,7 +697,7 @@ Read an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Read&lt;T&
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-BinarySerializer-Read&lt;T&gt;(System-IO-Stream)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> instance from which the object is to be deserialized. |
+| <a name='DefaultEcs-Serialization-BinarySerializer-Read&lt;T&gt;(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance from which the object is to be deserialized. |
 
 
 | Exception type | Cause |
@@ -706,11 +706,11 @@ Read an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Read&lt;T&
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Serialize(System.IO.Stream, DefaultEcs.World) `method`
-Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to save. |
 
 
@@ -721,11 +721,11 @@ Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') in
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)'></a>
 ### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
-Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)'></a>
@@ -739,7 +739,7 @@ Writes an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Write&lt
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> instance on which the object is to be serialized. |
+| <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance on which the object is to be serialized. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-obj'></a>obj | The object to serialize. |
 
 
@@ -785,12 +785,12 @@ Processes the maximum number of component of type [T](#DefaultEcs-Serialization-
 Provides extension methods to the [DefaultEcs.Serialization.ISerializer](#DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') type.
 <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)'></a>
 ### Serialize(DefaultEcs.Serialization.ISerializer, System.IO.Stream, DefaultEcs.Entity[]) `method`
-Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
 | <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-serializer'></a>serializer | The [DefaultEcs.Serialization.ISerializer](#DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') instance to use. |
-| <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
 <a name='DefaultEcs-Serialization-ISerializer'></a>
@@ -798,7 +798,7 @@ Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity')
 Provides a set of methods to save and load DefaultEcs objects.
 <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream)'></a>
 ### Deserialize(System.IO.Stream) `method`
-Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance from the given <see cref="T:System.IO.Stream" />.
+Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 |   |   |
 | - | - |
@@ -807,11 +807,11 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> from which the data will be loaded. |
+| <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 
 <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Deserialize(System.IO.Stream, DefaultEcs.World) `method`
-Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given <see cref="T:System.IO.Stream" /> into the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
+Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') into the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
 
 |   |   |
 | - | - |
@@ -820,25 +820,25 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> from which the data will be loaded. |
+| <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 | <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance on which the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will be created. |
 
 <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Serialize(System.IO.Stream, DefaultEcs.World) `method`
-Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to save. |
 
 <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)'></a>
 ### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
-Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
 <a name='DefaultEcs-Serialization-TextSerializer'></a>
@@ -846,7 +846,7 @@ Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity')
 Provides a basic implementation of the [DefaultEcs.Serialization.ISerializer](#DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') interface using a text readable format.
 <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream)'></a>
 ### Deserialize(System.IO.Stream) `method`
-Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance from the given <see cref="T:System.IO.Stream" />.
+Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 |   |   |
 | - | - |
@@ -855,7 +855,7 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> from which the data will be loaded. |
+| <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 
 
 | Exception type | Cause |
@@ -864,7 +864,7 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 
 <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Deserialize(System.IO.Stream, DefaultEcs.World) `method`
-Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given <see cref="T:System.IO.Stream" /> into the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
+Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') into the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
 
 |   |   |
 | - | - |
@@ -873,7 +873,7 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> from which the data will be loaded. |
+| <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance on which the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will be created. |
 
 <a name='DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt;(System-IO-Stream)'></a>
@@ -892,7 +892,7 @@ Read an object of type [T](#DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt;(System-IO-Stream)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> instance from which the object is to be deserialized. |
+| <a name='DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt;(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance from which the object is to be deserialized. |
 
 
 | Exception type | Cause |
@@ -901,11 +901,11 @@ Read an object of type [T](#DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt
 
 <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Serialize(System.IO.Stream, DefaultEcs.World) `method`
-Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to save. |
 
 
@@ -916,11 +916,11 @@ Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') in
 
 <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)'></a>
 ### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
-Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided <see cref="T:System.IO.Stream" />.
+Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> in which the data will be saved. |
+| <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
 <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)'></a>
@@ -934,7 +934,7 @@ Writes an object of type [T](#DefaultEcs-Serialization-TextSerializer-Write&lt;T
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>stream | The <see cref="T:System.IO.Stream" /> instance on which the object is to be serialized. |
+| <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance on which the object is to be serialized. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-obj'></a>obj | The object to serialize. |
 
 
@@ -1011,11 +1011,11 @@ Represents a class to set up easily a custom action as a system update.
 
 <a name='DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)'></a>
 ### #ctor(System.Action&lt;T&gt;) `constructor`
-Initialises a new instance of the [DefaultEcs.System.ActionSystem&lt;T&gt;](#DefaultEcs-System-ActionSystem&lt;T&gt; 'DefaultEcs.System.ActionSystem&lt;T&gt;') class with the given <see cref="T:System.Action`1" />.
+Initialises a new instance of the [DefaultEcs.System.ActionSystem&lt;T&gt;](#DefaultEcs-System-ActionSystem&lt;T&gt; 'DefaultEcs.System.ActionSystem&lt;T&gt;') class with the given [System.Action`1](https://docs.microsoft.com/en-us/dotnet/api/System.Action`1 'System.Action`1').
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)-action'></a>action | The <see cref="T:System.Action`1" /> to call as update. |
+| <a name='DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)-action'></a>action | The [System.Action`1](https://docs.microsoft.com/en-us/dotnet/api/System.Action`1 'System.Action`1') to call as update. |
 
 
 | Exception type | Cause |
@@ -1297,7 +1297,7 @@ Initialises a new instance of the [DefaultEcs.System.SystemRunner&lt;T&gt;](#Def
 
 | Parameter name | Description |
 | -------------- | ----------- |
-| <a name='DefaultEcs-System-SystemRunner&lt;T&gt;--ctor(System-Int32)-degreeOfParallelism'></a>degreeOfParallelism | The number of <see cref="T:System.Threading.Tasks.Task" /> instances used to update a system in parallel. |
+| <a name='DefaultEcs-System-SystemRunner&lt;T&gt;--ctor(System-Int32)-degreeOfParallelism'></a>degreeOfParallelism | The number of [System.Threading.Tasks.Task](https://docs.microsoft.com/en-us/dotnet/api/System.Threading.Tasks.Task 'System.Threading.Tasks.Task') instances used to update a system in parallel. |
 
 
 | Exception type | Cause |
