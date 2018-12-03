@@ -1,0 +1,9 @@
+### [DefaultEcs](./Home.md 'Home')
+# DefaultEcs.System.ASystem&lt;T&gt;.Update(T) 'method'
+<a name='DefaultEcs-System-ASystem&lt;T&gt;-Update(T)'></a>
+### Update(T) `method`
+Updates the system once.
+### Parameters
+<a name='DefaultEcs-System-ASystem&lt;T&gt;-Update(T)-state'></a>
+'** state **'
+The state to use.

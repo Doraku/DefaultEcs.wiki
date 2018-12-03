@@ -1,0 +1,7 @@
+### [DefaultEcs](./Home.md 'Home')
+# DefaultEcs.Serialization.IComponentTypeReader 'type'
+<a name='DefaultEcs-Serialization-IComponentTypeReader'></a>
+## IComponentTypeReader `type`
+Exposes a method to be called back when getting the maximum number of component of a [DefaultEcs.World](./DefaultEcs-World.md 'DefaultEcs.World'), primarly used for serialization purpose.
+## method
+- [OnRead&lt;T&gt;(System.Int32)](./DefaultEcs-Serialization-IComponentTypeReader-OnRead&lt;T&gt;(System-Int32).md 'DefaultEcs.Serialization.IComponentTypeReader.OnRead&lt;T&gt;(System.Int32)')
