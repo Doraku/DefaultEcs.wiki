@@ -1,12 +1,10 @@
-### [DefaultEcs](./Home.md 'Home')
-# DefaultEcs.Serialization.BinarySerializer.Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) 'method'
-<a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)'></a>
-### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
-Serializes the given [DefaultEcs.Entity](./DefaultEcs-Entity.md 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
+### [DefaultEcs](./Home 'Home')
+# DefaultEcs.Serialization.BinarySerializer.Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
+Serializes the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 ### Parameters
 <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>
-'** stream **'
+`** stream **`
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved.
 <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>
-'** entities **'
-The [DefaultEcs.Entity](./DefaultEcs-Entity.md 'DefaultEcs.Entity') instances to save.
+`** entities **`
+The [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances to save.

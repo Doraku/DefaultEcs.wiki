@@ -1,18 +1,16 @@
-### [DefaultEcs](./Home.md 'Home')
-# DefaultEcs.Serialization.BinarySerializer.Write&lt;T&gt;(System.IO.Stream, T) 'method'
-<a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)'></a>
-### Write&lt;T&gt;(System.IO.Stream, T) `method`
+### [DefaultEcs](./Home 'Home')
+# DefaultEcs.Serialization.BinarySerializer.Write&lt;T&gt;(System.IO.Stream, T) `method`
 Writes an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-T 'DefaultEcs.Serialization.BinarySerializer.Write&lt;T&gt;(System.IO.Stream, T).T') on the given stream.
 ### Type parameters
 <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-T'></a>
-'** T **'
+`** T **`
 The type of the object serialized.
 ### Parameters
 <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>
-'** stream **'
+`** stream **`
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance on which the object is to be serialized.
 <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-obj'></a>
-'** obj **'
+`** obj **`
 The object to serialize.
 ### Exceptions
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
