@@ -136,13 +136,13 @@ Creates a copy of current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Ent
 | **Returns** | The created [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') in the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-CopyTo(DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to which copy current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') and its components. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
 <a name='DefaultEcs-Entity-Dispose()'></a>
@@ -157,8 +157,8 @@ Indicates whether the current object is equal to another object of the same type
 | **Returns** | true if the current object is equal to the other parameter; otherwise, false. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-Equals(DefaultEcs-Entity)-other'></a>other | An object to compare with this object. |
 
 <a name='DefaultEcs-Entity-Equals(System-Object)'></a>
@@ -170,8 +170,8 @@ Indicates whether this instance and a specified object are equal.
 | **Returns** | true if obj and this instance are the same type and represent the same value;<br/>otherwise, false. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-Equals(System-Object)-obj'></a>obj | The object to compare with the current instance. |
 
 <a name='DefaultEcs-Entity-Get&lt;T&gt;()'></a>
@@ -188,8 +188,8 @@ Gets the component of type [T](#DefaultEcs-Entity-Get&lt;T&gt;()-T 'DefaultEcs.E
 | **Returns** | A reference to the component. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.Exception](https://docs.microsoft.com/en-us/dotnet/api/System.Exception 'System.Exception') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') or does not have a component of type [T](#DefaultEcs-Entity-Get&lt;T&gt;()-T 'DefaultEcs.Entity.Get&lt;T&gt;().T'). |
 
 <a name='DefaultEcs-Entity-GetChildren()'></a>
@@ -225,8 +225,8 @@ Returns whether the current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.E
 ### ReadAllComponents(DefaultEcs.Serialization.IComponentReader) `method`
 Calls on [reader](#DefaultEcs-Entity-ReadAllComponents(DefaultEcs-Serialization-IComponentReader)-reader 'DefaultEcs.Entity.ReadAllComponents(DefaultEcs.Serialization.IComponentReader).reader') with all the component of the current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity').<br/>This method is primiraly used for serialization purpose and should not be called in game logic.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-ReadAllComponents(DefaultEcs-Serialization-IComponentReader)-reader'></a>reader | The [DefaultEcs.Serialization.IComponentReader](#DefaultEcs-Serialization-IComponentReader 'DefaultEcs.Serialization.IComponentReader') instance to be used as callback with the current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') components. |
 
 <a name='DefaultEcs-Entity-Remove&lt;T&gt;()'></a>
@@ -241,13 +241,13 @@ Removes the component of type [T](#DefaultEcs-Entity-Remove&lt;T&gt;()-T 'Defaul
 ### RemoveFromChildrenOf(DefaultEcs.Entity) `method`
 Remove the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') from current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') parents.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-RemoveFromChildrenOf(DefaultEcs-Entity)-parent'></a>parent | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') which acts as parent. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Child and parent [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') come from a different [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
@@ -255,13 +255,13 @@ Remove the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') fro
 ### RemoveFromParentsOf(DefaultEcs.Entity) `method`
 Remove the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') from current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') children.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-RemoveFromParentsOf(DefaultEcs-Entity)-child'></a>child | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') which acts as child. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Child and parent [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') come from a different [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
@@ -274,26 +274,26 @@ Sets the value of the component of type [T](#DefaultEcs-Entity-Set&lt;T&gt;(T)-T
 | <a name='DefaultEcs-Entity-Set&lt;T&gt;(T)-T'></a>T | The type of the component. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-Set&lt;T&gt;(T)-component'></a>component | The value of the component. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Max number of component of type [T](#DefaultEcs-Entity-Set&lt;T&gt;(T)-T 'DefaultEcs.Entity.Set&lt;T&gt;(T).T') reached. |
 
 <a name='DefaultEcs-Entity-SetAsChildOf(DefaultEcs-Entity)'></a>
 ### SetAsChildOf(DefaultEcs.Entity) `method`
 Makes it so when given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') is disposed, current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will also be disposed.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-SetAsChildOf(DefaultEcs-Entity)-parent'></a>parent | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') which acts as parent. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Child and parent [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') come from a different [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
@@ -301,13 +301,13 @@ Makes it so when given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity
 ### SetAsParentOf(DefaultEcs.Entity) `method`
 Makes it so when current [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') is disposed, given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will also be disposed.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-SetAsParentOf(DefaultEcs-Entity)-child'></a>child | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') which acts as child. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Child and parent [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') come from a different [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
@@ -320,13 +320,13 @@ Sets the value of the component of type [T](#DefaultEcs-Entity-SetSameAs&lt;T&gt
 | <a name='DefaultEcs-Entity-SetSameAs&lt;T&gt;(DefaultEcs-Entity)-T'></a>T | The type of the component. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Entity-SetSameAs&lt;T&gt;(DefaultEcs-Entity)-reference'></a>reference | The other [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') used as reference. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Reference [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') comes from a different [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Reference [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') does not have a component of type [T](#DefaultEcs-Entity-SetSameAs&lt;T&gt;(DefaultEcs-Entity)-T 'DefaultEcs.Entity.SetSameAs&lt;T&gt;(DefaultEcs.Entity).T'). |
@@ -346,7 +346,7 @@ Gets the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') contained i
 
 |   |   |
 | - | - |
-| **Returns** | A [System.ReadOnlySpan`1](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan-1 'System.ReadOnlySpan`1') of the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') contained in the current [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet'). |
+| **Returns** | A [System.ReadOnlySpan&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ReadOnlySpan-1 'System.ReadOnlySpan&lt;&gt;') of the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') contained in the current [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet'). |
 
 <a name='DefaultEcs-EntitySetBuilder'></a>
 ## EntitySetBuilder `type`
@@ -405,8 +405,8 @@ Publishes a [T](#DefaultEcs-IPublisher-Publish&lt;T&gt;(T)-T 'DefaultEcs.IPublis
 | <a name='DefaultEcs-IPublisher-Publish&lt;T&gt;(T)-T'></a>T | The type of the object to publish. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-IPublisher-Publish&lt;T&gt;(T)-message'></a>message | The object to publish. |
 
 <a name='DefaultEcs-IPublisher-Subscribe&lt;T&gt;(DefaultEcs-SubscribeAction&lt;T&gt;)'></a>
@@ -423,8 +423,8 @@ Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](#DefaultEcs-SubscribeAction&
 | **Returns** | An [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') object used to unsubscribe. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-IPublisher-Subscribe&lt;T&gt;(DefaultEcs-SubscribeAction&lt;T&gt;)-action'></a>action | The delegate to be called back. |
 
 <a name='DefaultEcs-SubscribeAttribute'></a>
@@ -447,13 +447,13 @@ Subscribes automatically methods of a Type marked with the [DefaultEcs.Subscribe
 | **Returns** | A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-IPublisherExtension-Subscribe&lt;T&gt;(DefaultEcs-IPublisher)-publisher'></a>publisher | The [DefaultEcs.IPublisher](#DefaultEcs-IPublisher 'DefaultEcs.IPublisher') instance. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | publisher is null. |
 | [System.NotSupportedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotSupportedException 'System.NotSupportedException') | [DefaultEcs.SubscribeAttribute](#DefaultEcs-SubscribeAttribute 'DefaultEcs.SubscribeAttribute') is used on an uncompatible method of the instance. |
 
@@ -471,14 +471,14 @@ Subscribes automatically methods of an instance and its Type marked with the [De
 | **Returns** | A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-IPublisherExtension-Subscribe&lt;T&gt;(DefaultEcs-IPublisher-_T)-publisher'></a>publisher | The [DefaultEcs.IPublisher](#DefaultEcs-IPublisher 'DefaultEcs.IPublisher') instance. |
 | <a name='DefaultEcs-IPublisherExtension-Subscribe&lt;T&gt;(DefaultEcs-IPublisher-_T)-target'></a>target | The instance. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | publisher or target is null. |
 | [System.NotSupportedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotSupportedException 'System.NotSupportedException') | [DefaultEcs.SubscribeAttribute](#DefaultEcs-SubscribeAttribute 'DefaultEcs.SubscribeAttribute') is used on an uncompatible method of the instance. |
 
@@ -491,14 +491,14 @@ Subscribes automatically methods of a Type marked with the [DefaultEcs.Subscribe
 | **Returns** | A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-IPublisherExtension-Subscribe(DefaultEcs-IPublisher-_System-Type)-publisher'></a>publisher | The [DefaultEcs.IPublisher](#DefaultEcs-IPublisher 'DefaultEcs.IPublisher') instance. |
 | <a name='DefaultEcs-IPublisherExtension-Subscribe(DefaultEcs-IPublisher-_System-Type)-type'></a>type | The type. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | publisher or type is null. |
 | [System.NotSupportedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotSupportedException 'System.NotSupportedException') | [DefaultEcs.SubscribeAttribute](#DefaultEcs-SubscribeAttribute 'DefaultEcs.SubscribeAttribute') is used on an uncompatible method of the instance. |
 
@@ -515,13 +515,13 @@ Initializes a new instance of the [DefaultEcs.World](#DefaultEcs-World 'DefaultE
 ### #ctor(System.Int32) `constructor`
 Initializes a new instance of the [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') class.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-World--ctor(System-Int32)-maxEntityCount'></a>maxEntityCount | The maximum number of [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') that can exist in this [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException') | [maxEntityCount](#DefaultEcs-World--ctor(System-Int32)-maxEntityCount 'DefaultEcs.World.#ctor(System.Int32).maxEntityCount') cannot be negative. |
 
 <a name='DefaultEcs-World-CreateEntity()'></a>
@@ -533,8 +533,8 @@ Creates a new instance of the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs
 | **Returns** | The created [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity'). |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException') | Max number of [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') reached. |
 
 <a name='DefaultEcs-World-Dispose()'></a>
@@ -551,7 +551,7 @@ Gets all the component of a given type [T](#DefaultEcs-World-GetAllComponents&lt
 
 |   |   |
 | - | - |
-| **Returns** | A [System.Span`1](https://docs.microsoft.com/en-us/dotnet/api/System.Span-1 'System.Span`1') pointing directly to the component values to edit them. |
+| **Returns** | A [System.Span&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Span-1 'System.Span&lt;&gt;') pointing directly to the component values to edit them. |
 
 <a name='DefaultEcs-World-GetAllEntities()'></a>
 ### GetAllEntities() `method`
@@ -591,16 +591,16 @@ Publishes a [T](#DefaultEcs-World-Publish&lt;T&gt;(T)-T 'DefaultEcs.World.Publis
 | <a name='DefaultEcs-World-Publish&lt;T&gt;(T)-T'></a>T | The type of the object to publish. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-World-Publish&lt;T&gt;(T)-message'></a>message | The object to publish. |
 
 <a name='DefaultEcs-World-ReadAllComponentTypes(DefaultEcs-Serialization-IComponentTypeReader)'></a>
 ### ReadAllComponentTypes(DefaultEcs.Serialization.IComponentTypeReader) `method`
 Calls on [reader](#DefaultEcs-World-ReadAllComponentTypes(DefaultEcs-Serialization-IComponentTypeReader)-reader 'DefaultEcs.World.ReadAllComponentTypes(DefaultEcs.Serialization.IComponentTypeReader).reader') with all the maximum number of component of the current [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').<br/>This method is primiraly used for serialization purpose and should not be called in game logic.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-World-ReadAllComponentTypes(DefaultEcs-Serialization-IComponentTypeReader)-reader'></a>reader | The [DefaultEcs.Serialization.IComponentTypeReader](#DefaultEcs-Serialization-IComponentTypeReader 'DefaultEcs.Serialization.IComponentTypeReader') instance to be used as callback with the current [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') maximum number of component. |
 
 <a name='DefaultEcs-World-SetMaximumComponentCount&lt;T&gt;(System-Int32)'></a>
@@ -617,13 +617,13 @@ Sets up the current [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') to 
 | **Returns** | Whether the maximum count has been setted or not. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-World-SetMaximumComponentCount&lt;T&gt;(System-Int32)-maxComponentCount'></a>maxComponentCount | The maximum number of component of type [T](#DefaultEcs-World-SetMaximumComponentCount&lt;T&gt;(System-Int32)-T 'DefaultEcs.World.SetMaximumComponentCount&lt;T&gt;(System.Int32).T') that can exist in this [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World'). |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException') | [maxComponentCount](#DefaultEcs-World-SetMaximumComponentCount&lt;T&gt;(System-Int32)-maxComponentCount 'DefaultEcs.World.SetMaximumComponentCount&lt;T&gt;(System.Int32).maxComponentCount') cannot be negative. |
 
 <a name='DefaultEcs-World-Subscribe&lt;T&gt;(DefaultEcs-SubscribeAction&lt;T&gt;)'></a>
@@ -640,8 +640,8 @@ Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](#DefaultEcs-SubscribeAction&
 | **Returns** | An [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') object used to unsubscribe. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-World-Subscribe&lt;T&gt;(DefaultEcs-SubscribeAction&lt;T&gt;)-action'></a>action | The delegate to be called back. |
 
 <a name='DefaultEcs-Serialization'></a>
@@ -658,13 +658,13 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 | **Returns** | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance loaded. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream)-stream 'DefaultEcs.Serialization.BinarySerializer.Deserialize(System.IO.Stream).stream') is null. |
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)'></a>
@@ -676,8 +676,8 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 | **Returns** | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances loaded. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance on which the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will be created. |
 
@@ -695,27 +695,27 @@ Read an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Read&lt;T&
 | **Returns** | The object deserialized. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Read&lt;T&gt;(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance from which the object is to be deserialized. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-BinarySerializer-Read&lt;T&gt;(System-IO-Stream)-stream 'DefaultEcs.Serialization.BinarySerializer.Read&lt;T&gt;(System.IO.Stream).stream') is null. |
 
 <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Serialize(System.IO.Stream, DefaultEcs.World) `method`
 Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to save. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream 'DefaultEcs.Serialization.BinarySerializer.Serialize(System.IO.Stream, DefaultEcs.World).stream') is null. |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [world](#DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world 'DefaultEcs.Serialization.BinarySerializer.Serialize(System.IO.Stream, DefaultEcs.World).world') is null. |
 
@@ -723,8 +723,8 @@ Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') in
 ### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
 Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
@@ -737,14 +737,14 @@ Writes an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Write&lt
 | <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-T'></a>T | The type of the object serialized. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance on which the object is to be serialized. |
 | <a name='DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-obj'></a>obj | The object to serialize. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-BinarySerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream 'DefaultEcs.Serialization.BinarySerializer.Write&lt;T&gt;(System.IO.Stream, T).stream') is null. |
 
 <a name='DefaultEcs-Serialization-IComponentReader'></a>
@@ -759,8 +759,8 @@ Processes the component of type [T](#DefaultEcs-Serialization-IComponentReader-O
 | <a name='DefaultEcs-Serialization-IComponentReader-OnRead&lt;T&gt;(T-_DefaultEcs-Entity)-T'></a>T | The type of component. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-IComponentReader-OnRead&lt;T&gt;(T-_DefaultEcs-Entity)-component'></a>component | The component. |
 | <a name='DefaultEcs-Serialization-IComponentReader-OnRead&lt;T&gt;(T-_DefaultEcs-Entity)-componentOwner'></a>componentOwner | The owner of the component instance, in case it is used by multiple [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity'). |
 
@@ -776,8 +776,8 @@ Processes the maximum number of component of type [T](#DefaultEcs-Serialization-
 | <a name='DefaultEcs-Serialization-IComponentTypeReader-OnRead&lt;T&gt;(System-Int32)-T'></a>T | The type of component. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-IComponentTypeReader-OnRead&lt;T&gt;(System-Int32)-maxComponentCount'></a>maxComponentCount | The maximum number of component of type [T](#DefaultEcs-Serialization-IComponentTypeReader-OnRead&lt;T&gt;(System-Int32)-T 'DefaultEcs.Serialization.IComponentTypeReader.OnRead&lt;T&gt;(System.Int32).T'). |
 
 <a name='DefaultEcs-Serialization-ISerializerExtension'></a>
@@ -787,8 +787,8 @@ Provides extension methods to the [DefaultEcs.Serialization.ISerializer](#Defaul
 ### Serialize(DefaultEcs.Serialization.ISerializer, System.IO.Stream, DefaultEcs.Entity[]) `method`
 Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-serializer'></a>serializer | The [DefaultEcs.Serialization.ISerializer](#DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') instance to use. |
 | <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
@@ -805,8 +805,8 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 | **Returns** | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance loaded. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 
 <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)'></a>
@@ -818,8 +818,8 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 | **Returns** | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances loaded. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 | <a name='DefaultEcs-Serialization-ISerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance on which the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will be created. |
 
@@ -827,8 +827,8 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 ### Serialize(System.IO.Stream, DefaultEcs.World) `method`
 Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to save. |
 
@@ -836,8 +836,8 @@ Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') in
 ### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
 Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-ISerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
@@ -853,13 +853,13 @@ Deserializes a [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance
 | **Returns** | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance loaded. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream)-stream 'DefaultEcs.Serialization.TextSerializer.Deserialize(System.IO.Stream).stream') is null. |
 
 <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)'></a>
@@ -871,8 +871,8 @@ Deserializes [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instanc
 | **Returns** | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances loaded. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance on which the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') will be created. |
 
@@ -890,27 +890,27 @@ Read an object of type [T](#DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt
 | **Returns** | The object deserialized. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt;(System-IO-Stream)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance from which the object is to be deserialized. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-TextSerializer-Read&lt;T&gt;(System-IO-Stream)-stream 'DefaultEcs.Serialization.TextSerializer.Read&lt;T&gt;(System.IO.Stream).stream') is null. |
 
 <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)'></a>
 ### Serialize(System.IO.Stream, DefaultEcs.World) `method`
 Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') instance to save. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-stream 'DefaultEcs.Serialization.TextSerializer.Serialize(System.IO.Stream, DefaultEcs.World).stream') is null. |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [world](#DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_DefaultEcs-World)-world 'DefaultEcs.Serialization.TextSerializer.Serialize(System.IO.Stream, DefaultEcs.World).world') is null. |
 
@@ -918,8 +918,8 @@ Serializes the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') in
 ### Serialize(System.IO.Stream, System.Collections.Generic.IEnumerable&lt;DefaultEcs.Entity&gt;) `method`
 Serializes the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to save. |
 
@@ -932,14 +932,14 @@ Writes an object of type [T](#DefaultEcs-Serialization-TextSerializer-Write&lt;T
 | <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-T'></a>T | The type of the object serialized. |
 
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream'></a>stream | The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance on which the object is to be serialized. |
 | <a name='DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-obj'></a>obj | The object to serialize. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [stream](#DefaultEcs-Serialization-TextSerializer-Write&lt;T&gt;(System-IO-Stream-_T)-stream 'DefaultEcs.Serialization.TextSerializer.Write&lt;T&gt;(System.IO.Stream, T).stream') is null. |
 
 <a name='DefaultEcs-System'></a>
@@ -957,27 +957,27 @@ Represents a base class to process updates on a given [DefaultEcs.World](#Defaul
 ### #ctor(DefaultEcs.World) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt; 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;') class with the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;--ctor(DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') on which to process the update. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [world](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;--ctor(DefaultEcs-World)-world 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.#ctor(DefaultEcs.World).world') is null. |
 
 <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;TState&gt;)'></a>
 ### #ctor(DefaultEcs.World, DefaultEcs.System.SystemRunner&lt;TState&gt;) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt; 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;') class with the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') and [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;TState&gt;)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') on which to process the update. |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;TState&gt;)-runner'></a>runner | The [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') used to process the update in parallel if not null. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [world](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;TState&gt;)-world 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.#ctor(DefaultEcs.World, DefaultEcs.System.SystemRunner&lt;TState&gt;).world') is null. |
 
 <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-Dispose()'></a>
@@ -987,8 +987,8 @@ Does nothing.
 ### Update(TState, System.Span&lt;TComponent&gt;) `method`
 Update the given [TComponent](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent') once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-Update(TState-_System-Span&lt;TComponent&gt;)-state'></a>state | The state to use. |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-Update(TState-_System-Span&lt;TComponent&gt;)-components'></a>components | The [TComponent](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent') to update. |
 
@@ -996,8 +996,8 @@ Update the given [TComponent](#DefaultEcs-System-AComponentSystem&lt;TState-_TCo
 ### Update(TState, TComponent) `method`
 Update the given [TComponent](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent') once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-Update(TState-_TComponent)-state'></a>state | The state to use. |
 | <a name='DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-Update(TState-_TComponent)-component'></a>component | The [TComponent](#DefaultEcs-System-AComponentSystem&lt;TState-_TComponent&gt;-TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent') to update. |
 
@@ -1011,15 +1011,15 @@ Represents a class to set up easily a custom action as a system update.
 
 <a name='DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)'></a>
 ### #ctor(System.Action&lt;T&gt;) `constructor`
-Initialises a new instance of the [DefaultEcs.System.ActionSystem&lt;T&gt;](#DefaultEcs-System-ActionSystem&lt;T&gt; 'DefaultEcs.System.ActionSystem&lt;T&gt;') class with the given [System.Action`1](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1').
+Initialises a new instance of the [DefaultEcs.System.ActionSystem&lt;T&gt;](#DefaultEcs-System-ActionSystem&lt;T&gt; 'DefaultEcs.System.ActionSystem&lt;T&gt;') class with the given [System.Action&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action&lt;&gt;').
 
-| Parameter name | Description |
-| -------------- | ----------- |
-| <a name='DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)-action'></a>action | The [System.Action`1](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1') to call as update. |
+| Parameter | Description |
+| --------- | ----------- |
+| <a name='DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)-action'></a>action | The [System.Action&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action&lt;&gt;') to call as update. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [action](#DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;)-action 'DefaultEcs.System.ActionSystem&lt;T&gt;.#ctor(System.Action&lt;T&gt;).action') is null. |
 
 <a name='DefaultEcs-System-ActionSystem&lt;T&gt;-Dispose()'></a>
@@ -1029,8 +1029,8 @@ Does nothing.
 ### Update(T) `method`
 Updates the system once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ActionSystem&lt;T&gt;-Update(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-ComponentAttribute'></a>
@@ -1046,8 +1046,8 @@ Whether the component type should be included or excluded.
 ### #ctor(System.Type, System.Boolean) `constructor`
 Initialize a new instance of the [DefaultEcs.System.ComponentAttribute](#DefaultEcs-System-ComponentAttribute 'DefaultEcs.System.ComponentAttribute') type.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ComponentAttribute--ctor(System-Type-_System-Boolean)-componentType'></a>componentType | The type of the component. |
 | <a name='DefaultEcs-System-ComponentAttribute--ctor(System-Type-_System-Boolean)-include'></a>include | Whether the component type should be included or excluded. |
 
@@ -1058,8 +1058,8 @@ Represents a component type to include when building the inner [DefaultEcs.Entit
 ### #ctor(System.Type) `constructor`
 Initialize a new instance of the [DefaultEcs.System.WithAttribute](#DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute') type.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-WithAttribute--ctor(System-Type)-componentType'></a>componentType | The type of the component to include. |
 
 <a name='DefaultEcs-System-WithoutAttribute'></a>
@@ -1069,8 +1069,8 @@ Represents a component type to exclude when building the inner [DefaultEcs.Entit
 ### #ctor(System.Type) `constructor`
 Initialize a new instance of the [DefaultEcs.System.WithoutAttribute](#DefaultEcs-System-WithoutAttribute 'DefaultEcs.System.WithoutAttribute') type.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-WithoutAttribute--ctor(System-Type)-componentType'></a>componentType | The type of the component to exclude. |
 
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;'></a>
@@ -1085,54 +1085,54 @@ Represents a base class to process updates on a given [DefaultEcs.EntitySet](#De
 ### #ctor(DefaultEcs.EntitySet) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](#DefaultEcs-System-AEntitySystem&lt;T&gt; 'DefaultEcs.System.AEntitySystem&lt;T&gt;') class with the given [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet)-set'></a>set | The [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet') on which to process the update. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [set](#DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet)-set 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.EntitySet).set') is null. |
 
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet-_DefaultEcs-System-SystemRunner&lt;T&gt;)'></a>
 ### #ctor(DefaultEcs.EntitySet, DefaultEcs.System.SystemRunner&lt;T&gt;) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](#DefaultEcs-System-AEntitySystem&lt;T&gt; 'DefaultEcs.System.AEntitySystem&lt;T&gt;') class with the given [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet') and [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet-_DefaultEcs-System-SystemRunner&lt;T&gt;)-set'></a>set | The [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet') on which to process the update. |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet-_DefaultEcs-System-SystemRunner&lt;T&gt;)-runner'></a>runner | The [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') used to process the update in parallel if not null. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [set](#DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet-_DefaultEcs-System-SystemRunner&lt;T&gt;)-set 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.EntitySet, DefaultEcs.System.SystemRunner&lt;T&gt;).set') is null. |
 
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World)'></a>
 ### #ctor(DefaultEcs.World) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](#DefaultEcs-System-AEntitySystem&lt;T&gt; 'DefaultEcs.System.AEntitySystem&lt;T&gt;') class with the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').<br/>To create the inner [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet'), [DefaultEcs.System.WithAttribute](#DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute') and [DefaultEcs.System.WithoutAttribute](#DefaultEcs-System-WithoutAttribute 'DefaultEcs.System.WithoutAttribute') attributes will be used.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') from which to get the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to process the update. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [world](#DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World)-world 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.World).world') is null. |
 
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;T&gt;)'></a>
 ### #ctor(DefaultEcs.World, DefaultEcs.System.SystemRunner&lt;T&gt;) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](#DefaultEcs-System-AEntitySystem&lt;T&gt; 'DefaultEcs.System.AEntitySystem&lt;T&gt;') class with the given [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World').<br/>To create the inner [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.EntitySet'), [DefaultEcs.System.WithAttribute](#DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute') and [DefaultEcs.System.WithoutAttribute](#DefaultEcs-System-WithoutAttribute 'DefaultEcs.System.WithoutAttribute') attributes will be used.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;T&gt;)-world'></a>world | The [DefaultEcs.World](#DefaultEcs-World 'DefaultEcs.World') from which to get the [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to process the update. |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;T&gt;)-runner'></a>runner | The [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') used to process the update in parallel if not null. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException') | [world](#DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World-_DefaultEcs-System-SystemRunner&lt;T&gt;)-world 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.World, DefaultEcs.System.SystemRunner&lt;T&gt;).world') is null. |
 
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;-Dispose()'></a>
@@ -1142,8 +1142,8 @@ Disposes of the inner [DefaultEcs.EntitySet](#DefaultEcs-EntitySet 'DefaultEcs.E
 ### Update(T, DefaultEcs.Entity) `method`
 Update the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instance once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;-Update(T-_DefaultEcs-Entity)-state'></a>state | The state to use. |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;-Update(T-_DefaultEcs-Entity)-entity'></a>entity | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instance to update. |
 
@@ -1151,8 +1151,8 @@ Update the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') ins
 ### Update(T, System.ReadOnlySpan&lt;DefaultEcs.Entity&gt;) `method`
 Update the given [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;-Update(T-_System-ReadOnlySpan&lt;DefaultEcs-Entity&gt;)-state'></a>state | The state to use. |
 | <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;-Update(T-_System-ReadOnlySpan&lt;DefaultEcs-Entity&gt;)-entities'></a>entities | The [DefaultEcs.Entity](#DefaultEcs-Entity 'DefaultEcs.Entity') instances to update. |
 
@@ -1171,8 +1171,8 @@ Initialise a new instance of the [DefaultEcs.System.ASystem&lt;T&gt;](#DefaultEc
 ### #ctor(DefaultEcs.System.SystemRunner&lt;T&gt;) `constructor`
 Initialise a new instance of the [DefaultEcs.System.ASystem&lt;T&gt;](#DefaultEcs-System-ASystem&lt;T&gt; 'DefaultEcs.System.ASystem&lt;T&gt;') class with the given [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;').
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ASystem&lt;T&gt;--ctor(DefaultEcs-System-SystemRunner&lt;T&gt;)-runner'></a>runner | The [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') used to process the update in parallel if not null. |
 
 <a name='DefaultEcs-System-ASystem&lt;T&gt;-Dispose()'></a>
@@ -1182,24 +1182,24 @@ Does nothing.
 ### PostUpdate(T) `method`
 Performs a post-update treatment.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ASystem&lt;T&gt;-PostUpdate(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-ASystem&lt;T&gt;-PreUpdate(T)'></a>
 ### PreUpdate(T) `method`
 Performs a pre-update treatment.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ASystem&lt;T&gt;-PreUpdate(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-ASystem&lt;T&gt;-Update(T)'></a>
 ### Update(T) `method`
 Updates the system once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ASystem&lt;T&gt;-Update(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-ISystem&lt;T&gt;'></a>
@@ -1214,8 +1214,8 @@ Exposes a method to update a system.
 ### Update(T) `method`
 Updates the system once.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ISystem&lt;T&gt;-Update(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;'></a>
@@ -1230,8 +1230,8 @@ Represents a collection of [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-Syst
 ### #ctor(DefaultEcs.System.ISystem&lt;T&gt;, DefaultEcs.System.SystemRunner&lt;T&gt;, DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
 Initialises a new instance of the [DefaultEcs.System.ParallelSystem&lt;T&gt;](#DefaultEcs-System-ParallelSystem&lt;T&gt; 'DefaultEcs.System.ParallelSystem&lt;T&gt;') class.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;--ctor(DefaultEcs-System-ISystem&lt;T&gt;-_DefaultEcs-System-SystemRunner&lt;T&gt;-_DefaultEcs-System-ISystem&lt;T&gt;--)-mainSystem'></a>mainSystem | The [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-System-ISystem&lt;T&gt; 'DefaultEcs.System.ISystem&lt;T&gt;') instance to be updated on the calling thread. |
 | <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;--ctor(DefaultEcs-System-ISystem&lt;T&gt;-_DefaultEcs-System-SystemRunner&lt;T&gt;-_DefaultEcs-System-ISystem&lt;T&gt;--)-runner'></a>runner | The [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') used to process the update in parallel if not null. |
 | <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;--ctor(DefaultEcs-System-ISystem&lt;T&gt;-_DefaultEcs-System-SystemRunner&lt;T&gt;-_DefaultEcs-System-ISystem&lt;T&gt;--)-systems'></a>systems | The [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-System-ISystem&lt;T&gt; 'DefaultEcs.System.ISystem&lt;T&gt;') instances. |
@@ -1240,8 +1240,8 @@ Initialises a new instance of the [DefaultEcs.System.ParallelSystem&lt;T&gt;](#D
 ### #ctor(DefaultEcs.System.SystemRunner&lt;T&gt;, DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
 Initialises a new instance of the [DefaultEcs.System.ParallelSystem&lt;T&gt;](#DefaultEcs-System-ParallelSystem&lt;T&gt; 'DefaultEcs.System.ParallelSystem&lt;T&gt;') class.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;--ctor(DefaultEcs-System-SystemRunner&lt;T&gt;-_DefaultEcs-System-ISystem&lt;T&gt;--)-runner'></a>runner | The [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') used to process the update in parallel if not null. |
 | <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;--ctor(DefaultEcs-System-SystemRunner&lt;T&gt;-_DefaultEcs-System-ISystem&lt;T&gt;--)-systems'></a>systems | The [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-System-ISystem&lt;T&gt; 'DefaultEcs.System.ISystem&lt;T&gt;') instances. |
 
@@ -1252,8 +1252,8 @@ Disposes all the inner [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-System-I
 ### PreUpdate(T) `method`
 Performs a pre-update treatment.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-ParallelSystem&lt;T&gt;-PreUpdate(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-SequentialSystem&lt;T&gt;'></a>
@@ -1268,8 +1268,8 @@ Represents a collection of [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-Syst
 ### #ctor(DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
 Initialises a new instance of the [DefaultEcs.System.SequentialSystem&lt;T&gt;](#DefaultEcs-System-SequentialSystem&lt;T&gt; 'DefaultEcs.System.SequentialSystem&lt;T&gt;') class.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-SequentialSystem&lt;T&gt;--ctor(DefaultEcs-System-ISystem&lt;T&gt;--)-systems'></a>systems | The [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-System-ISystem&lt;T&gt; 'DefaultEcs.System.ISystem&lt;T&gt;') instances. |
 
 <a name='DefaultEcs-System-SequentialSystem&lt;T&gt;-Dispose()'></a>
@@ -1279,8 +1279,8 @@ Disposes all the inner [DefaultEcs.System.ISystem&lt;T&gt;](#DefaultEcs-System-I
 ### Update(T) `method`
 Updates all the systems once sequentially.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-SequentialSystem&lt;T&gt;-Update(T)-state'></a>state | The state to use. |
 
 <a name='DefaultEcs-System-SystemRunner&lt;T&gt;'></a>
@@ -1295,13 +1295,13 @@ Represents an helper object used to update a system in parallel.
 ### #ctor(System.Int32) `constructor`
 Initialises a new instance of the [DefaultEcs.System.SystemRunner&lt;T&gt;](#DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;') class.
 
-| Parameter name | Description |
-| -------------- | ----------- |
+| Parameter | Description |
+| --------- | ----------- |
 | <a name='DefaultEcs-System-SystemRunner&lt;T&gt;--ctor(System-Int32)-degreeOfParallelism'></a>degreeOfParallelism | The number of [System.Threading.Tasks.Task](https://docs.microsoft.com/en-us/dotnet/api/System.Threading.Tasks.Task 'System.Threading.Tasks.Task') instances used to update a system in parallel. |
 
 
-| Exception type | Cause |
-| -------------- | ----- |
+| Exception | Cause |
+| --------- | ----- |
 | [System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException') | [degreeOfParallelism](#DefaultEcs-System-SystemRunner&lt;T&gt;--ctor(System-Int32)-degreeOfParallelism 'DefaultEcs.System.SystemRunner&lt;T&gt;.#ctor(System.Int32).degreeOfParallelism') cannot be inferior to one. |
 
 <a name='DefaultEcs-System-SystemRunner&lt;T&gt;-Dispose()'></a>
