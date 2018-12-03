@@ -1,4 +1,5 @@
 ### [DefaultEcs](./Home 'Home')
+### [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity')
 # DefaultEcs.Entity.GetHashCode() `method`
 Returns the hash code for this instance.
 ### Returns

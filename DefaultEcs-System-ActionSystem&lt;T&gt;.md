@@ -3,7 +3,7 @@
 Represents a class to set up easily a custom action as a system update.
 ### Type parameters
 <a name='DefaultEcs-System-ActionSystem&lt;T&gt;-T'></a>
-`** T **`
+`**T**`
 The type of the object used as state to update the system.
 ## method
 - [#ctor(System.Action&lt;T&gt;)](./DefaultEcs-System-ActionSystem&lt;T&gt;--ctor(System-Action&lt;T&gt;) 'DefaultEcs.System.ActionSystem&lt;T&gt;.#ctor(System.Action&lt;T&gt;)')

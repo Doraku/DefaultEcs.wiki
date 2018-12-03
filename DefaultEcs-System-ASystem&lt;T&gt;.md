@@ -3,7 +3,7 @@
 Represents a base class to process updates, supporting a [DefaultEcs.System.SystemRunner&lt;T&gt;](./DefaultEcs-System-SystemRunner&lt;T&gt; 'DefaultEcs.System.SystemRunner&lt;T&gt;'). Do not inherit from this class directly.
 ### Type parameters
 <a name='DefaultEcs-System-ASystem&lt;T&gt;-T'></a>
-`** T **`
+`**T**`
 The type of the object used as state to update the system.
 ## method
 - [#ctor()](./DefaultEcs-System-ASystem&lt;T&gt;--ctor() 'DefaultEcs.System.ASystem&lt;T&gt;.#ctor()')

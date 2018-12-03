@@ -1,4 +1,5 @@
 ### [DefaultEcs](./Home 'Home')
+### [DefaultEcs.EntitySetBuilder](./DefaultEcs-EntitySetBuilder 'DefaultEcs.EntitySetBuilder')
 # DefaultEcs.EntitySetBuilder.Build() `method`
 Returns an [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet') with the specified rules.
 ### Returns

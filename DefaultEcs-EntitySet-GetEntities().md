@@ -1,4 +1,5 @@
 ### [DefaultEcs](./Home 'Home')
+### [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet')
 # DefaultEcs.EntitySet.GetEntities() `method`
 Gets the [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') contained in the current [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet').
 ### Returns

@@ -1,10 +1,12 @@
 ### [DefaultEcs](./Home 'Home')
+### [DefaultEcs.System.AEntitySystem&lt;T&gt;](./DefaultEcs-System-AEntitySystem&lt;T&gt; 'DefaultEcs.System.AEntitySystem&lt;T&gt;')
 # DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.World) `method`
 Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](./DefaultEcs-System-AEntitySystem&lt;T&gt; 'DefaultEcs.System.AEntitySystem&lt;T&gt;') class with the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').<br/>To create the inner [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet'), [DefaultEcs.System.WithAttribute](./DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute') and [DefaultEcs.System.WithoutAttribute](./DefaultEcs-System-WithoutAttribute 'DefaultEcs.System.WithoutAttribute') attributes will be used.
 ### Parameters
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World)-world'></a>
-`** world **`
+`**world**`
 The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') from which to get the [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances to process the update.
 ### Exceptions
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
+
 [world](#DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-World)-world 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.World).world') is null.

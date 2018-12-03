@@ -1,7 +1,8 @@
 ### [DefaultEcs](./Home 'Home')
+### [DefaultEcs.System.WithAttribute](./DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute')
 # DefaultEcs.System.WithAttribute.#ctor(System.Type) `method`
 Initialize a new instance of the [DefaultEcs.System.WithAttribute](./DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute') type.
 ### Parameters
 <a name='DefaultEcs-System-WithAttribute--ctor(System-Type)-componentType'></a>
-`** componentType **`
+`**componentType**`
 The type of the component to include.

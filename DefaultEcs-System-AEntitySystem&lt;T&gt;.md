@@ -3,7 +3,7 @@
 Represents a base class to process updates on a given [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet') instance.
 ### Type parameters
 <a name='DefaultEcs-System-AEntitySystem&lt;T&gt;-T'></a>
-`** T **`
+`**T**`
 The type of the object used as state to update the system.
 ## method
 - [#ctor(DefaultEcs.EntitySet)](./DefaultEcs-System-AEntitySystem&lt;T&gt;--ctor(DefaultEcs-EntitySet) 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.EntitySet)')
