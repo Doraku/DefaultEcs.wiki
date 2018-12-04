@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.IPublisher](./DefaultEcs-IPublisher 'DefaultEcs.IPublisher')
-# DefaultEcs.IPublisher.Publish&lt;T&gt;(T) `method`
+## DefaultEcs.IPublisher.Publish&lt;T&gt;(T) `method`
 Publishes a [T](#DefaultEcs-IPublisher-Publish-T-(T)-T 'DefaultEcs.IPublisher.Publish&lt;T&gt;(T).T') object.
 ### Type parameters
 

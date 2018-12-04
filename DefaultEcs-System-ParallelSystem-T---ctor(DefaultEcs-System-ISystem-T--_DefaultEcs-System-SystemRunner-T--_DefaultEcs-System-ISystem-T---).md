@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.ParallelSystem&lt;T&gt;](./DefaultEcs-System-ParallelSystem-T- 'DefaultEcs.System.ParallelSystem&lt;T&gt;')
-# DefaultEcs.System.ParallelSystem&lt;T&gt;.#ctor(DefaultEcs.System.ISystem&lt;T&gt;, DefaultEcs.System.SystemRunner&lt;T&gt;, DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
+## DefaultEcs.System.ParallelSystem&lt;T&gt;.#ctor(DefaultEcs.System.ISystem&lt;T&gt;, DefaultEcs.System.SystemRunner&lt;T&gt;, DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
 Initialises a new instance of the [DefaultEcs.System.ParallelSystem&lt;T&gt;](./DefaultEcs-System-ParallelSystem-T- 'DefaultEcs.System.ParallelSystem&lt;T&gt;') class.
 ### Parameters
 

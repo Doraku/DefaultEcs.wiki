@@ -1,4 +1,4 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.ASystem&lt;T&gt;](./DefaultEcs-System-ASystem-T- 'DefaultEcs.System.ASystem&lt;T&gt;')
-# DefaultEcs.System.ASystem&lt;T&gt;.#ctor() `constructor`
+## DefaultEcs.System.ASystem&lt;T&gt;.#ctor() `constructor`
 Initialise a new instance of the [DefaultEcs.System.ASystem&lt;T&gt;](./DefaultEcs-System-ASystem-T- 'DefaultEcs.System.ASystem&lt;T&gt;') class.

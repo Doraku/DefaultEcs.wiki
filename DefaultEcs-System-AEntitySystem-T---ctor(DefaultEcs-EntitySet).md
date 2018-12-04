@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.AEntitySystem&lt;T&gt;](./DefaultEcs-System-AEntitySystem-T- 'DefaultEcs.System.AEntitySystem&lt;T&gt;')
-# DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.EntitySet) `constructor`
+## DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.EntitySet) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](./DefaultEcs-System-AEntitySystem-T- 'DefaultEcs.System.AEntitySystem&lt;T&gt;') class with the given [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet').
 ### Parameters
 

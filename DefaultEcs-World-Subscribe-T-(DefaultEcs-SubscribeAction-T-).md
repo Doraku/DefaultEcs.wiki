@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World')
-# DefaultEcs.World.Subscribe&lt;T&gt;(DefaultEcs.SubscribeAction&lt;T&gt;) `method`
+## DefaultEcs.World.Subscribe&lt;T&gt;(DefaultEcs.SubscribeAction&lt;T&gt;) `method`
 Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](./DefaultEcs-SubscribeAction-T- 'DefaultEcs.SubscribeAction&lt;T&gt;') to be called back when a [T](#DefaultEcs-World-Subscribe-T-(DefaultEcs-SubscribeAction-T-)-T 'DefaultEcs.World.Subscribe&lt;T&gt;(DefaultEcs.SubscribeAction&lt;T&gt;).T') object is published.
 ### Type parameters
 

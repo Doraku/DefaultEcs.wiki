@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World')
-# DefaultEcs.World.Publish&lt;T&gt;(T) `method`
+## DefaultEcs.World.Publish&lt;T&gt;(T) `method`
 Publishes a [T](#DefaultEcs-World-Publish-T-(T)-T 'DefaultEcs.World.Publish&lt;T&gt;(T).T') object.
 ### Type parameters
 

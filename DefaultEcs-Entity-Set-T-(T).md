@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity')
-# DefaultEcs.Entity.Set&lt;T&gt;(T) `method`
+## DefaultEcs.Entity.Set&lt;T&gt;(T) `method`
 Sets the value of the component of type [T](#DefaultEcs-Entity-Set-T-(T)-T 'DefaultEcs.Entity.Set&lt;T&gt;(T).T') on the current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity').
 ### Type parameters
 

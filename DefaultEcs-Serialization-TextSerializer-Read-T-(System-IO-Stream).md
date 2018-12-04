@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.TextSerializer](./DefaultEcs-Serialization-TextSerializer 'DefaultEcs.Serialization.TextSerializer')
-# DefaultEcs.Serialization.TextSerializer.Read&lt;T&gt;(System.IO.Stream) `method`
+## DefaultEcs.Serialization.TextSerializer.Read&lt;T&gt;(System.IO.Stream) `method`
 Read an object of type [T](#DefaultEcs-Serialization-TextSerializer-Read-T-(System-IO-Stream)-T 'DefaultEcs.Serialization.TextSerializer.Read&lt;T&gt;(System.IO.Stream).T') from the given stream.
 ### Type parameters
 

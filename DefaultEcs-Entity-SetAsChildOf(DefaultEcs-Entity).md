@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity')
-# DefaultEcs.Entity.SetAsChildOf(DefaultEcs.Entity) `method`
+## DefaultEcs.Entity.SetAsChildOf(DefaultEcs.Entity) `method`
 Makes it so when given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') is disposed, current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') will also be disposed.
 ### Parameters
 

@@ -1,7 +1,7 @@
 ### [DefaultEcs](./Home 'Home')
-# DefaultEcs.Serialization.TextSerializer `type`
+## DefaultEcs.Serialization.TextSerializer `type`
 Provides a basic implementation of the [DefaultEcs.Serialization.ISerializer](./DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') interface using a text readable format.
-## method
+### method
 - [Deserialize(System.IO.Stream)](./DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream) 'DefaultEcs.Serialization.TextSerializer.Deserialize(System.IO.Stream)')
 - [Deserialize(System.IO.Stream, DefaultEcs.World)](./DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream-_DefaultEcs-World) 'DefaultEcs.Serialization.TextSerializer.Deserialize(System.IO.Stream, DefaultEcs.World)')
 - [Read&lt;T&gt;(System.IO.Stream)](./DefaultEcs-Serialization-TextSerializer-Read-T-(System-IO-Stream) 'DefaultEcs.Serialization.TextSerializer.Read&lt;T&gt;(System.IO.Stream)')

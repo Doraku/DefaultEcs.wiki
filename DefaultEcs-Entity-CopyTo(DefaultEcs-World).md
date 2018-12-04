@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity')
-# DefaultEcs.Entity.CopyTo(DefaultEcs.World) `method`
+## DefaultEcs.Entity.CopyTo(DefaultEcs.World) `method`
 Creates a copy of current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') with all of its components in the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
 ### Parameters
 

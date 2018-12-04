@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.TextSerializer](./DefaultEcs-Serialization-TextSerializer 'DefaultEcs.Serialization.TextSerializer')
-# DefaultEcs.Serialization.TextSerializer.Serialize(System.IO.Stream, DefaultEcs.World) `method`
+## DefaultEcs.Serialization.TextSerializer.Serialize(System.IO.Stream, DefaultEcs.World) `method`
 Serializes the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') into the provided [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 ### Parameters
 

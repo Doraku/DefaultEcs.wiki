@@ -1,5 +1,5 @@
 ### [DefaultEcs](./Home 'Home')
-# DefaultEcs.Serialization.ISerializerExtension `type`
+## DefaultEcs.Serialization.ISerializerExtension `type`
 Provides extension methods to the [DefaultEcs.Serialization.ISerializer](./DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') type.
-## method
+### method
 - [Serialize(DefaultEcs.Serialization.ISerializer, System.IO.Stream, DefaultEcs.Entity[])](./DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--) 'DefaultEcs.Serialization.ISerializerExtension.Serialize(DefaultEcs.Serialization.ISerializer, System.IO.Stream, DefaultEcs.Entity[])')

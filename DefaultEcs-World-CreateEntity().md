@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World')
-# DefaultEcs.World.CreateEntity() `method`
+## DefaultEcs.World.CreateEntity() `method`
 Creates a new instance of the [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') struct.
 ### Returns
 The created [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity').

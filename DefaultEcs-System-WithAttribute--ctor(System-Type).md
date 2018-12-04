@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.WithAttribute](./DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute')
-# DefaultEcs.System.WithAttribute.#ctor(System.Type) `constructor`
+## DefaultEcs.System.WithAttribute.#ctor(System.Type) `constructor`
 Initialize a new instance of the [DefaultEcs.System.WithAttribute](./DefaultEcs-System-WithAttribute 'DefaultEcs.System.WithAttribute') type.
 ### Parameters
 

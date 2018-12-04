@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.BinarySerializer](./DefaultEcs-Serialization-BinarySerializer 'DefaultEcs.Serialization.BinarySerializer')
-# DefaultEcs.Serialization.BinarySerializer.Deserialize(System.IO.Stream, DefaultEcs.World) `method`
+## DefaultEcs.Serialization.BinarySerializer.Deserialize(System.IO.Stream, DefaultEcs.World) `method`
 Deserializes [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances with their components from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') into the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
 ### Parameters
 

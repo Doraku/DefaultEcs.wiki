@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.BinarySerializer](./DefaultEcs-Serialization-BinarySerializer 'DefaultEcs.Serialization.BinarySerializer')
-# DefaultEcs.Serialization.BinarySerializer.Read&lt;T&gt;(System.IO.Stream) `method`
+## DefaultEcs.Serialization.BinarySerializer.Read&lt;T&gt;(System.IO.Stream) `method`
 Read an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Read-T-(System-IO-Stream)-T 'DefaultEcs.Serialization.BinarySerializer.Read&lt;T&gt;(System.IO.Stream).T') from the given stream.
 ### Type parameters
 

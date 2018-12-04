@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;](./DefaultEcs-System-AComponentSystem-TState-_TComponent- 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;')
-# DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.#ctor(DefaultEcs.World, DefaultEcs.System.SystemRunner&lt;TState&gt;) `constructor`
+## DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.#ctor(DefaultEcs.World, DefaultEcs.System.SystemRunner&lt;TState&gt;) `constructor`
 Initialise a new instance of the [DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;](./DefaultEcs-System-AComponentSystem-TState-_TComponent- 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;') class with the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') and [DefaultEcs.System.SystemRunner&lt;T&gt;](./DefaultEcs-System-SystemRunner-T- 'DefaultEcs.System.SystemRunner&lt;T&gt;').
 ### Parameters
 

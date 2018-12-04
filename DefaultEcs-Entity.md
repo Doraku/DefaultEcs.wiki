@@ -1,7 +1,7 @@
 ### [DefaultEcs](./Home 'Home')
-# DefaultEcs.Entity `type`
+## DefaultEcs.Entity `type`
 Represents an item in the [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').<br/>Only use [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') generated from the [DefaultEcs.World.CreateEntity()](./DefaultEcs-World-CreateEntity() 'DefaultEcs.World.CreateEntity()') method.
-## method
+### method
 - [CopyTo(DefaultEcs.World)](./DefaultEcs-Entity-CopyTo(DefaultEcs-World) 'DefaultEcs.Entity.CopyTo(DefaultEcs.World)')
 - [Dispose()](./DefaultEcs-Entity-Dispose() 'DefaultEcs.Entity.Dispose()')
 - [Equals(DefaultEcs.Entity)](./DefaultEcs-Entity-Equals(DefaultEcs-Entity) 'DefaultEcs.Entity.Equals(DefaultEcs.Entity)')

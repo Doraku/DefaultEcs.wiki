@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity')
-# DefaultEcs.Entity.RemoveFromParentsOf(DefaultEcs.Entity) `method`
+## DefaultEcs.Entity.RemoveFromParentsOf(DefaultEcs.Entity) `method`
 Remove the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') from current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') children.
 ### Parameters
 

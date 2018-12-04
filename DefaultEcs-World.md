@@ -1,12 +1,12 @@
 ### [DefaultEcs](./Home 'Home')
-# DefaultEcs.World `type`
+## DefaultEcs.World `type`
 Represents a item use to create and manage [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') objects.
-## constructor
+### constructor
 - [#ctor()](./DefaultEcs-World--ctor() 'DefaultEcs.World.#ctor()')
 - [#ctor(System.Int32)](./DefaultEcs-World--ctor(System-Int32) 'DefaultEcs.World.#ctor(System.Int32)')
-## property
+### property
 - [MaxEntityCount](./DefaultEcs-World-MaxEntityCount 'DefaultEcs.World.MaxEntityCount')
-## method
+### method
 - [CreateEntity()](./DefaultEcs-World-CreateEntity() 'DefaultEcs.World.CreateEntity()')
 - [Dispose()](./DefaultEcs-World-Dispose() 'DefaultEcs.World.Dispose()')
 - [GetAllComponents&lt;T&gt;()](./DefaultEcs-World-GetAllComponents-T-() 'DefaultEcs.World.GetAllComponents&lt;T&gt;()')
