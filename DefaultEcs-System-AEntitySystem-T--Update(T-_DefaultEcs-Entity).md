@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.AEntitySystem&lt;T&gt;](./DefaultEcs-System-AEntitySystem-T- 'DefaultEcs.System.AEntitySystem&lt;T&gt;')
-## DefaultEcs.System.AEntitySystem&lt;T&gt;.Update(T, DefaultEcs.Entity) `method`
+## Update(T, DefaultEcs.Entity) `method`
 Update the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instance once.
 ### Parameters
 

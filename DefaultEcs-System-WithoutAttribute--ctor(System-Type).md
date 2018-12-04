@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.WithoutAttribute](./DefaultEcs-System-WithoutAttribute 'DefaultEcs.System.WithoutAttribute')
-## DefaultEcs.System.WithoutAttribute.#ctor(System.Type) `constructor`
+## #ctor(System.Type) `constructor`
 Initialize a new instance of the [DefaultEcs.System.WithoutAttribute](./DefaultEcs-System-WithoutAttribute 'DefaultEcs.System.WithoutAttribute') type.
 ### Parameters
 

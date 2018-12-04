@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.SequentialSystem&lt;T&gt;](./DefaultEcs-System-SequentialSystem-T- 'DefaultEcs.System.SequentialSystem&lt;T&gt;')
-## DefaultEcs.System.SequentialSystem&lt;T&gt;.#ctor(DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
+## #ctor(DefaultEcs.System.ISystem&lt;T&gt;[]) `constructor`
 Initialises a new instance of the [DefaultEcs.System.SequentialSystem&lt;T&gt;](./DefaultEcs-System-SequentialSystem-T- 'DefaultEcs.System.SequentialSystem&lt;T&gt;') class.
 ### Parameters
 

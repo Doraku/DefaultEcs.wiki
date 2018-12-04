@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.IComponentTypeReader](./DefaultEcs-Serialization-IComponentTypeReader 'DefaultEcs.Serialization.IComponentTypeReader')
-## DefaultEcs.Serialization.IComponentTypeReader.OnRead&lt;T&gt;(System.Int32) `method`
+## OnRead&lt;T&gt;(System.Int32) `method`
 Processes the maximum number of component of type [T](#DefaultEcs-Serialization-IComponentTypeReader-OnRead-T-(System-Int32)-T 'DefaultEcs.Serialization.IComponentTypeReader.OnRead&lt;T&gt;(System.Int32).T').
 ### Type parameters
 

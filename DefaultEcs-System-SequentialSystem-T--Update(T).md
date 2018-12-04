@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.SequentialSystem&lt;T&gt;](./DefaultEcs-System-SequentialSystem-T- 'DefaultEcs.System.SequentialSystem&lt;T&gt;')
-## DefaultEcs.System.SequentialSystem&lt;T&gt;.Update(T) `method`
+## Update(T) `method`
 Updates all the systems once sequentially.
 ### Parameters
 

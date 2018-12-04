@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.BinarySerializer](./DefaultEcs-Serialization-BinarySerializer 'DefaultEcs.Serialization.BinarySerializer')
-## DefaultEcs.Serialization.BinarySerializer.Write&lt;T&gt;(System.IO.Stream, T) `method`
+## Write&lt;T&gt;(System.IO.Stream, T) `method`
 Writes an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Write-T-(System-IO-Stream-_T)-T 'DefaultEcs.Serialization.BinarySerializer.Write&lt;T&gt;(System.IO.Stream, T).T') on the given stream.
 ### Type parameters
 

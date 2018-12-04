@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.IPublisherExtension](./DefaultEcs-IPublisherExtension 'DefaultEcs.IPublisherExtension')
-## DefaultEcs.IPublisherExtension.Subscribe&lt;T&gt;(DefaultEcs.IPublisher, T) `method`
+## Subscribe&lt;T&gt;(DefaultEcs.IPublisher, T) `method`
 Subscribes automatically methods of an instance and its Type marked with the [DefaultEcs.SubscribeAttribute](./DefaultEcs-SubscribeAttribute 'DefaultEcs.SubscribeAttribute') on an [DefaultEcs.IPublisher](./DefaultEcs-IPublisher 'DefaultEcs.IPublisher') instance.
 ### Type parameters
 

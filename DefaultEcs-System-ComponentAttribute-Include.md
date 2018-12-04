@@ -1,4 +1,4 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.ComponentAttribute](./DefaultEcs-System-ComponentAttribute 'DefaultEcs.System.ComponentAttribute')
-## DefaultEcs.System.ComponentAttribute.Include `field`
+## Include `field`
 Whether the component type should be included or excluded.

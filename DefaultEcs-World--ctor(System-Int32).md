@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World')
-## DefaultEcs.World.#ctor(System.Int32) `constructor`
+## #ctor(System.Int32) `constructor`
 Initializes a new instance of the [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') class.
 ### Parameters
 

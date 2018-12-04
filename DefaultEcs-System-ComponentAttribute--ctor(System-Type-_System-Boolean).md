@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.ComponentAttribute](./DefaultEcs-System-ComponentAttribute 'DefaultEcs.System.ComponentAttribute')
-## DefaultEcs.System.ComponentAttribute.#ctor(System.Type, System.Boolean) `constructor`
+## #ctor(System.Type, System.Boolean) `constructor`
 Initialize a new instance of the [DefaultEcs.System.ComponentAttribute](./DefaultEcs-System-ComponentAttribute 'DefaultEcs.System.ComponentAttribute') type.
 ### Parameters
 

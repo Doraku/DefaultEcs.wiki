@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.ParallelSystem&lt;T&gt;](./DefaultEcs-System-ParallelSystem-T- 'DefaultEcs.System.ParallelSystem&lt;T&gt;')
-## DefaultEcs.System.ParallelSystem&lt;T&gt;.PreUpdate(T) `method`
+## PreUpdate(T) `method`
 Performs a pre-update treatment.
 ### Parameters
 

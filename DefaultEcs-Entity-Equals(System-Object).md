@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity')
-## DefaultEcs.Entity.Equals(System.Object) `method`
+## Equals(System.Object) `method`
 Indicates whether this instance and a specified object are equal.
 ### Parameters
 

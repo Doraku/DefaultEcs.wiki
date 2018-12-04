@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.SystemRunner&lt;T&gt;](./DefaultEcs-System-SystemRunner-T- 'DefaultEcs.System.SystemRunner&lt;T&gt;')
-## DefaultEcs.System.SystemRunner&lt;T&gt;.#ctor(System.Int32) `constructor`
+## #ctor(System.Int32) `constructor`
 Initialises a new instance of the [DefaultEcs.System.SystemRunner&lt;T&gt;](./DefaultEcs-System-SystemRunner-T- 'DefaultEcs.System.SystemRunner&lt;T&gt;') class.
 ### Parameters
 

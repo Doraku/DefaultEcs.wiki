@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.Serialization.ISerializer](./DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer')
-## DefaultEcs.Serialization.ISerializer.Deserialize(System.IO.Stream) `method`
+## Deserialize(System.IO.Stream) `method`
 Deserializes a [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instance from the given [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream').
 ### Parameters
 

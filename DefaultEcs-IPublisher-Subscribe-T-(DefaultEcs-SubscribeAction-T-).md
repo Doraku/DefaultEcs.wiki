@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.IPublisher](./DefaultEcs-IPublisher 'DefaultEcs.IPublisher')
-## DefaultEcs.IPublisher.Subscribe&lt;T&gt;(DefaultEcs.SubscribeAction&lt;T&gt;) `method`
+## Subscribe&lt;T&gt;(DefaultEcs.SubscribeAction&lt;T&gt;) `method`
 Subscribes an [DefaultEcs.SubscribeAction&lt;T&gt;](./DefaultEcs-SubscribeAction-T- 'DefaultEcs.SubscribeAction&lt;T&gt;') to be called back when a [T](#DefaultEcs-IPublisher-Subscribe-T-(DefaultEcs-SubscribeAction-T-)-T 'DefaultEcs.IPublisher.Subscribe&lt;T&gt;(DefaultEcs.SubscribeAction&lt;T&gt;).T') object is published.
 ### Type parameters
 

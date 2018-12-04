@@ -1,4 +1,4 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;](./DefaultEcs-System-AComponentSystem-TState-_TComponent- 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;')
-## DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.Dispose() `method`
+## Dispose() `method`
 Does nothing.

@@ -1,6 +1,6 @@
 ### [DefaultEcs](./Home 'Home')
 ### [DefaultEcs.System.ASystem&lt;T&gt;](./DefaultEcs-System-ASystem-T- 'DefaultEcs.System.ASystem&lt;T&gt;')
-## DefaultEcs.System.ASystem&lt;T&gt;.Update(T) `method`
+## Update(T) `method`
 Updates the system once.
 ### Parameters
 
