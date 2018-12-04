@@ -25,7 +25,7 @@ A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDispo
 
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
 
-publisher or target is null.
+[publisher](#DefaultEcs-IPublisherExtension-Subscribe-T-(DefaultEcs-IPublisher-_T)-publisher 'DefaultEcs.IPublisherExtension.Subscribe&lt;T&gt;(DefaultEcs.IPublisher, T).publisher') or [target](#DefaultEcs-IPublisherExtension-Subscribe-T-(DefaultEcs-IPublisher-_T)-target 'DefaultEcs.IPublisherExtension.Subscribe&lt;T&gt;(DefaultEcs.IPublisher, T).target') is null.
 
 [System.NotSupportedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotSupportedException 'System.NotSupportedException')
 
