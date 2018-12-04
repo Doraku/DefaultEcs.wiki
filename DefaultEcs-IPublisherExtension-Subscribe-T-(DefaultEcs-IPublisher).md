@@ -17,9 +17,11 @@ The [DefaultEcs.IPublisher](./DefaultEcs-IPublisher 'DefaultEcs.IPublisher') ins
 ### Returns
 A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister.
 ### Exceptions
+
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
 
 publisher is null.
+
 [System.NotSupportedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotSupportedException 'System.NotSupportedException')
 
 [DefaultEcs.SubscribeAttribute](./DefaultEcs-SubscribeAttribute 'DefaultEcs.SubscribeAttribute') is used on an uncompatible method of the instance.

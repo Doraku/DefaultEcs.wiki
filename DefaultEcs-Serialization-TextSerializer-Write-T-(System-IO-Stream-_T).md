@@ -20,6 +20,7 @@ The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Str
 
 The object to serialize.
 ### Exceptions
+
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
 
 [stream](#DefaultEcs-Serialization-TextSerializer-Write-T-(System-IO-Stream-_T)-stream 'DefaultEcs.Serialization.TextSerializer.Write&lt;T&gt;(System.IO.Stream, T).stream') is null.

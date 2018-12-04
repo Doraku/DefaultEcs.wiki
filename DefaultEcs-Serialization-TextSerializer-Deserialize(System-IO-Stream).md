@@ -11,6 +11,7 @@ The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Str
 ### Returns
 The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instance loaded.
 ### Exceptions
+
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
 
 [stream](#DefaultEcs-Serialization-TextSerializer-Deserialize(System-IO-Stream)-stream 'DefaultEcs.Serialization.TextSerializer.Deserialize(System.IO.Stream).stream') is null.

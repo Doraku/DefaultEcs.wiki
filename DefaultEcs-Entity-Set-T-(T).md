@@ -15,6 +15,7 @@ The type of the component.
 
 The value of the component.
 ### Exceptions
+
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
 
 Max number of component of type [T](#DefaultEcs-Entity-Set-T-(T)-T 'DefaultEcs.Entity.Set&lt;T&gt;(T).T') reached.

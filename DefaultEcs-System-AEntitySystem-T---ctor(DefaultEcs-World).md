@@ -9,6 +9,7 @@ Initialise a new instance of the [DefaultEcs.System.AEntitySystem&lt;T&gt;](./De
 
 The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') from which to get the [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances to process the update.
 ### Exceptions
+
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')
 
 [world](#DefaultEcs-System-AEntitySystem-T---ctor(DefaultEcs-World)-world 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.World).world') is null.

@@ -5,6 +5,7 @@ Creates a new instance of the [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEc
 ### Returns
 The created [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity').
 ### Exceptions
+
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
 
 Max number of [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') reached.

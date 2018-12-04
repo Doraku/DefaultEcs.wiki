@@ -11,6 +11,7 @@ The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instance to which 
 ### Returns
 The created [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') in the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
 ### Exceptions
+
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
 
 [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').

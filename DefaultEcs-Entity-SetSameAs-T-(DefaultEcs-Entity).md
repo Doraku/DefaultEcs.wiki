@@ -15,12 +15,15 @@ The type of the component.
 
 The other [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') used as reference.
 ### Exceptions
+
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
 
 [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') was not created from a [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
+
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
 
 Reference [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') comes from a different [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
+
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
 
 Reference [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') does not have a component of type [T](#DefaultEcs-Entity-SetSameAs-T-(DefaultEcs-Entity)-T 'DefaultEcs.Entity.SetSameAs&lt;T&gt;(DefaultEcs.Entity).T').

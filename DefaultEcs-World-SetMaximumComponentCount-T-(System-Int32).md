@@ -17,6 +17,7 @@ The maximum number of component of type [T](#DefaultEcs-World-SetMaximumComponen
 ### Returns
 Whether the maximum count has been setted or not.
 ### Exceptions
+
 [System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException')
 
 [maxComponentCount](#DefaultEcs-World-SetMaximumComponentCount-T-(System-Int32)-maxComponentCount 'DefaultEcs.World.SetMaximumComponentCount&lt;T&gt;(System.Int32).maxComponentCount') cannot be negative.
