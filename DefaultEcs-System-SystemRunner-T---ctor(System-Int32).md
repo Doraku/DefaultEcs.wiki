@@ -3,6 +3,7 @@
 # DefaultEcs.System.SystemRunner&lt;T&gt;.#ctor(System.Int32) `constructor`
 Initialises a new instance of the [DefaultEcs.System.SystemRunner&lt;T&gt;](./DefaultEcs-System-SystemRunner-T- 'DefaultEcs.System.SystemRunner&lt;T&gt;') class.
 ### Parameters
+
 <a name='DefaultEcs-System-SystemRunner-T---ctor(System-Int32)-degreeOfParallelism'></a>
 `degreeOfParallelism`
 

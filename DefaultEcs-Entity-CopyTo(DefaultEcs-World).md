@@ -3,6 +3,7 @@
 # DefaultEcs.Entity.CopyTo(DefaultEcs.World) `method`
 Creates a copy of current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') with all of its components in the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
 ### Parameters
+
 <a name='DefaultEcs-Entity-CopyTo(DefaultEcs-World)-world'></a>
 `world`
 

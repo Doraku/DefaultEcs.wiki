@@ -2,6 +2,7 @@
 # DefaultEcs.System.AEntitySystem&lt;T&gt; `type`
 Represents a base class to process updates on a given [DefaultEcs.EntitySet](./DefaultEcs-EntitySet 'DefaultEcs.EntitySet') instance.
 ### Type parameters
+
 <a name='DefaultEcs-System-AEntitySystem-T--T'></a>
 `T`
 

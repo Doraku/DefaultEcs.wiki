@@ -2,6 +2,7 @@
 # DefaultEcs.System.ParallelSystem&lt;T&gt; `type`
 Represents a collection of [DefaultEcs.System.ISystem&lt;T&gt;](./DefaultEcs-System-ISystem-T- 'DefaultEcs.System.ISystem&lt;T&gt;') to update in parallel.
 ### Type parameters
+
 <a name='DefaultEcs-System-ParallelSystem-T--T'></a>
 `T`
 

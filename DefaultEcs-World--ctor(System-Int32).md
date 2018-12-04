@@ -3,6 +3,7 @@
 # DefaultEcs.World.#ctor(System.Int32) `constructor`
 Initializes a new instance of the [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') class.
 ### Parameters
+
 <a name='DefaultEcs-World--ctor(System-Int32)-maxEntityCount'></a>
 `maxEntityCount`
 

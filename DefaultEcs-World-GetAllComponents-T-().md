@@ -3,6 +3,7 @@
 # DefaultEcs.World.GetAllComponents&lt;T&gt;() `method`
 Gets all the component of a given type [T](#DefaultEcs-World-GetAllComponents-T-()-T 'DefaultEcs.World.GetAllComponents&lt;T&gt;().T').
 ### Type parameters
+
 <a name='DefaultEcs-World-GetAllComponents-T-()-T'></a>
 `T`
 

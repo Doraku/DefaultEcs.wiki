@@ -3,11 +3,13 @@
 # DefaultEcs.Entity.Set&lt;T&gt;(T) `method`
 Sets the value of the component of type [T](#DefaultEcs-Entity-Set-T-(T)-T 'DefaultEcs.Entity.Set&lt;T&gt;(T).T') on the current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity').
 ### Type parameters
+
 <a name='DefaultEcs-Entity-Set-T-(T)-T'></a>
 `T`
 
 The type of the component.
 ### Parameters
+
 <a name='DefaultEcs-Entity-Set-T-(T)-component'></a>
 `component`
 

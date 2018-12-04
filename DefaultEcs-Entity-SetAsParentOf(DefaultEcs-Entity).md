@@ -3,6 +3,7 @@
 # DefaultEcs.Entity.SetAsParentOf(DefaultEcs.Entity) `method`
 Makes it so when current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') is disposed, given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') will also be disposed.
 ### Parameters
+
 <a name='DefaultEcs-Entity-SetAsParentOf(DefaultEcs-Entity)-child'></a>
 `child`
 

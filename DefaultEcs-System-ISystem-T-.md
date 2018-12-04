@@ -2,6 +2,7 @@
 # DefaultEcs.System.ISystem&lt;T&gt; `type`
 Exposes a method to update a system.
 ### Type parameters
+
 <a name='DefaultEcs-System-ISystem-T--T'></a>
 `T`
 

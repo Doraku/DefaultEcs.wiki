@@ -3,6 +3,7 @@
 # DefaultEcs.Entity.RemoveFromParentsOf(DefaultEcs.Entity) `method`
 Remove the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') from current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') children.
 ### Parameters
+
 <a name='DefaultEcs-Entity-RemoveFromParentsOf(DefaultEcs-Entity)-child'></a>
 `child`
 

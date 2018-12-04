@@ -3,6 +3,7 @@
 # DefaultEcs.Entity.Get&lt;T&gt;() `method`
 Gets the component of type [T](#DefaultEcs-Entity-Get-T-()-T 'DefaultEcs.Entity.Get&lt;T&gt;().T') on the current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity').
 ### Type parameters
+
 <a name='DefaultEcs-Entity-Get-T-()-T'></a>
 `T`
 
