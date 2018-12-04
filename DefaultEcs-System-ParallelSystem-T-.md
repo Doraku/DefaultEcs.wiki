@@ -3,7 +3,7 @@
 Represents a collection of [DefaultEcs.System.ISystem&lt;T&gt;](./DefaultEcs-System-ISystem-T- 'DefaultEcs.System.ISystem&lt;T&gt;') to update in parallel.
 ### Type parameters
 <a name='DefaultEcs-System-ParallelSystem-T--T'></a>
-`**T**`
+`T`
 The type of the object used as state to update the systems.
 ## constructor
 - [#ctor(DefaultEcs.System.ISystem&lt;T&gt;, DefaultEcs.System.SystemRunner&lt;T&gt;, DefaultEcs.System.ISystem&lt;T&gt;[])](./DefaultEcs-System-ParallelSystem-T---ctor(DefaultEcs-System-ISystem-T--_DefaultEcs-System-SystemRunner-T--_DefaultEcs-System-ISystem-T---) 'DefaultEcs.System.ParallelSystem&lt;T&gt;.#ctor(DefaultEcs.System.ISystem&lt;T&gt;, DefaultEcs.System.SystemRunner&lt;T&gt;, DefaultEcs.System.ISystem&lt;T&gt;[])')

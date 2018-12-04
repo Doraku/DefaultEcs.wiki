@@ -4,11 +4,11 @@
 Read an object of type [T](#DefaultEcs-Serialization-BinarySerializer-Read-T-(System-IO-Stream)-T 'DefaultEcs.Serialization.BinarySerializer.Read&lt;T&gt;(System.IO.Stream).T') from the given stream.
 ### Type parameters
 <a name='DefaultEcs-Serialization-BinarySerializer-Read-T-(System-IO-Stream)-T'></a>
-`**T**`
+`T`
 The type of the object deserialized.
 ### Parameters
 <a name='DefaultEcs-Serialization-BinarySerializer-Read-T-(System-IO-Stream)-stream'></a>
-`**stream**`
+`stream`
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance from which the object is to be deserialized.
 ### Returns
 The object deserialized.

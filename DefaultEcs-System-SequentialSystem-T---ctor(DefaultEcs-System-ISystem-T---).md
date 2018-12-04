@@ -4,5 +4,5 @@
 Initialises a new instance of the [DefaultEcs.System.SequentialSystem&lt;T&gt;](./DefaultEcs-System-SequentialSystem-T- 'DefaultEcs.System.SequentialSystem&lt;T&gt;') class.
 ### Parameters
 <a name='DefaultEcs-System-SequentialSystem-T---ctor(DefaultEcs-System-ISystem-T---)-systems'></a>
-`**systems**`
+`systems`
 The [DefaultEcs.System.ISystem&lt;T&gt;](./DefaultEcs-System-ISystem-T- 'DefaultEcs.System.ISystem&lt;T&gt;') instances.

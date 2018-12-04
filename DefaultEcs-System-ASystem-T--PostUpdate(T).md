@@ -4,5 +4,5 @@
 Performs a post-update treatment.
 ### Parameters
 <a name='DefaultEcs-System-ASystem-T--PostUpdate(T)-state'></a>
-`**state**`
+`state`
 The state to use.

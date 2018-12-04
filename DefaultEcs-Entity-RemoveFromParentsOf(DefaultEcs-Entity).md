@@ -4,7 +4,7 @@
 Remove the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') from current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') children.
 ### Parameters
 <a name='DefaultEcs-Entity-RemoveFromParentsOf(DefaultEcs-Entity)-child'></a>
-`**child**`
+`child`
 The [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') which acts as child.
 ### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')

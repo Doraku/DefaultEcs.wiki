@@ -4,5 +4,5 @@
 Updates the system once.
 ### Parameters
 <a name='DefaultEcs-System-ASystem-T--Update(T)-state'></a>
-`**state**`
+`state`
 The state to use.

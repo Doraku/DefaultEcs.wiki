@@ -4,11 +4,11 @@
 Sets the value of the component of type [T](#DefaultEcs-Entity-SetSameAs-T-(DefaultEcs-Entity)-T 'DefaultEcs.Entity.SetSameAs&lt;T&gt;(DefaultEcs.Entity).T') on the current Entity to the same instance of an other [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity').
 ### Type parameters
 <a name='DefaultEcs-Entity-SetSameAs-T-(DefaultEcs-Entity)-T'></a>
-`**T**`
+`T`
 The type of the component.
 ### Parameters
 <a name='DefaultEcs-Entity-SetSameAs-T-(DefaultEcs-Entity)-reference'></a>
-`**reference**`
+`reference`
 The other [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') used as reference.
 ### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')

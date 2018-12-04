@@ -3,10 +3,10 @@
 Represents a base class to process updates on a given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instance to all its components of type [TComponent](#DefaultEcs-System-AComponentSystem-TState-_TComponent--TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent').
 ### Type parameters
 <a name='DefaultEcs-System-AComponentSystem-TState-_TComponent--TState'></a>
-`**TState**`
+`TState`
 The type of the object used as state to update the system.
 <a name='DefaultEcs-System-AComponentSystem-TState-_TComponent--TComponent'></a>
-`**TComponent**`
+`TComponent`
 The type of component to update.
 ## constructor
 - [#ctor(DefaultEcs.World)](./DefaultEcs-System-AComponentSystem-TState-_TComponent---ctor(DefaultEcs-World) 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.#ctor(DefaultEcs.World)')

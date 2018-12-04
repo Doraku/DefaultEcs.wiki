@@ -4,7 +4,7 @@
 Initialise a new instance of the [DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;](./DefaultEcs-System-AComponentSystem-TState-_TComponent- 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;') class with the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
 ### Parameters
 <a name='DefaultEcs-System-AComponentSystem-TState-_TComponent---ctor(DefaultEcs-World)-world'></a>
-`**world**`
+`world`
 The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') on which to process the update.
 ### Exceptions
 [System.ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentNullException 'System.ArgumentNullException')

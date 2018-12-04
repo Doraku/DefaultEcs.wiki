@@ -3,7 +3,7 @@
 Represents a collection of [DefaultEcs.System.ISystem&lt;T&gt;](./DefaultEcs-System-ISystem-T- 'DefaultEcs.System.ISystem&lt;T&gt;') to update sequentially.
 ### Type parameters
 <a name='DefaultEcs-System-SequentialSystem-T--T'></a>
-`**T**`
+`T`
 The type of the object used as state to update the systems.
 ## constructor
 - [#ctor(DefaultEcs.System.ISystem&lt;T&gt;[])](./DefaultEcs-System-SequentialSystem-T---ctor(DefaultEcs-System-ISystem-T---) 'DefaultEcs.System.SequentialSystem&lt;T&gt;.#ctor(DefaultEcs.System.ISystem&lt;T&gt;[])')

@@ -4,8 +4,8 @@
 Update the given [TComponent](#DefaultEcs-System-AComponentSystem-TState-_TComponent--TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent') once.
 ### Parameters
 <a name='DefaultEcs-System-AComponentSystem-TState-_TComponent--Update(TState-_System-Span-TComponent-)-state'></a>
-`**state**`
+`state`
 The state to use.
 <a name='DefaultEcs-System-AComponentSystem-TState-_TComponent--Update(TState-_System-Span-TComponent-)-components'></a>
-`**components**`
+`components`
 The [TComponent](#DefaultEcs-System-AComponentSystem-TState-_TComponent--TComponent 'DefaultEcs.System.AComponentSystem&lt;TState, TComponent&gt;.TComponent') to update.
