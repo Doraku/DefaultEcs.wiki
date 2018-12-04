@@ -5,4 +5,5 @@ Initialize a new instance of the [DefaultEcs.System.WithAttribute](./DefaultEcs-
 ### Parameters
 <a name='DefaultEcs-System-WithAttribute--ctor(System-Type)-componentType'></a>
 `componentType`
+
 The type of the component to include.

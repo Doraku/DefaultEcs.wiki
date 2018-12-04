@@ -5,10 +5,12 @@ Sets up the current [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') to
 ### Type parameters
 <a name='DefaultEcs-World-SetMaximumComponentCount-T-(System-Int32)-T'></a>
 `T`
+
 The type of component.
 ### Parameters
 <a name='DefaultEcs-World-SetMaximumComponentCount-T-(System-Int32)-maxComponentCount'></a>
 `maxComponentCount`
+
 The maximum number of component of type [T](#DefaultEcs-World-SetMaximumComponentCount-T-(System-Int32)-T 'DefaultEcs.World.SetMaximumComponentCount&lt;T&gt;(System.Int32).T') that can exist in this [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').
 ### Returns
 Whether the maximum count has been setted or not.

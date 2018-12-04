@@ -4,6 +4,7 @@ Represents a base class to process updates, supporting a [DefaultEcs.System.Syst
 ### Type parameters
 <a name='DefaultEcs-System-ASystem-T--T'></a>
 `T`
+
 The type of the object used as state to update the system.
 ## constructor
 - [#ctor()](./DefaultEcs-System-ASystem-T---ctor() 'DefaultEcs.System.ASystem&lt;T&gt;.#ctor()')

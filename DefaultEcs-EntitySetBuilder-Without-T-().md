@@ -5,6 +5,7 @@ Makes a rule to ignore [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entit
 ### Type parameters
 <a name='DefaultEcs-EntitySetBuilder-Without-T-()-T'></a>
 `T`
+
 The type of component.
 ### Returns
 The current [DefaultEcs.EntitySetBuilder](./DefaultEcs-EntitySetBuilder 'DefaultEcs.EntitySetBuilder').

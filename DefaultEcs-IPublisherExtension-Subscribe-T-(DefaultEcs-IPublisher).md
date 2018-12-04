@@ -5,10 +5,12 @@ Subscribes automatically methods of a Type marked with the [DefaultEcs.Subscribe
 ### Type parameters
 <a name='DefaultEcs-IPublisherExtension-Subscribe-T-(DefaultEcs-IPublisher)-T'></a>
 `T`
+
 The Type.
 ### Parameters
 <a name='DefaultEcs-IPublisherExtension-Subscribe-T-(DefaultEcs-IPublisher)-publisher'></a>
 `publisher`
+
 The [DefaultEcs.IPublisher](./DefaultEcs-IPublisher 'DefaultEcs.IPublisher') instance.
 ### Returns
 A [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable') to unregister.

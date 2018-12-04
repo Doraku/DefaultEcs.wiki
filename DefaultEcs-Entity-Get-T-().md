@@ -5,6 +5,7 @@ Gets the component of type [T](#DefaultEcs-Entity-Get-T-()-T 'DefaultEcs.Entity.
 ### Type parameters
 <a name='DefaultEcs-Entity-Get-T-()-T'></a>
 `T`
+
 The type of the component.
 ### Returns
 A reference to the component.

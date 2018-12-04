@@ -5,4 +5,5 @@ Calls on [reader](#DefaultEcs-World-ReadAllComponentTypes(DefaultEcs-Serializati
 ### Parameters
 <a name='DefaultEcs-World-ReadAllComponentTypes(DefaultEcs-Serialization-IComponentTypeReader)-reader'></a>
 `reader`
+
 The [DefaultEcs.Serialization.IComponentTypeReader](./DefaultEcs-Serialization-IComponentTypeReader 'DefaultEcs.Serialization.IComponentTypeReader') instance to be used as callback with the current [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') maximum number of component.

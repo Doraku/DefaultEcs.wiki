@@ -5,10 +5,13 @@ Serializes the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity'
 ### Parameters
 <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-serializer'></a>
 `serializer`
+
 The [DefaultEcs.Serialization.ISerializer](./DefaultEcs-Serialization-ISerializer 'DefaultEcs.Serialization.ISerializer') instance to use.
 <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-stream'></a>
 `stream`
+
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved.
 <a name='DefaultEcs-Serialization-ISerializerExtension-Serialize(DefaultEcs-Serialization-ISerializer-_System-IO-Stream-_DefaultEcs-Entity--)-entities'></a>
 `entities`
+
 The [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances to save.

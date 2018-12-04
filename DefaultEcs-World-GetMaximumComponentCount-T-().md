@@ -6,5 +6,6 @@ Gets the maximum number of [T](#DefaultEcs-World-GetMaximumComponentCount-T-()-T
 <a name='DefaultEcs-World-GetMaximumComponentCount-T-()-T'></a>
 `T`
 
+
 ### Returns
 

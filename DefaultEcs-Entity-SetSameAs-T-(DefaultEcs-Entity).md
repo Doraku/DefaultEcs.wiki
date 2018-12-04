@@ -5,10 +5,12 @@ Sets the value of the component of type [T](#DefaultEcs-Entity-SetSameAs-T-(Defa
 ### Type parameters
 <a name='DefaultEcs-Entity-SetSameAs-T-(DefaultEcs-Entity)-T'></a>
 `T`
+
 The type of the component.
 ### Parameters
 <a name='DefaultEcs-Entity-SetSameAs-T-(DefaultEcs-Entity)-reference'></a>
 `reference`
+
 The other [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') used as reference.
 ### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')

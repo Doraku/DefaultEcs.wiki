@@ -5,6 +5,7 @@ Initialises a new instance of the [DefaultEcs.System.SystemRunner&lt;T&gt;](./De
 ### Parameters
 <a name='DefaultEcs-System-SystemRunner-T---ctor(System-Int32)-degreeOfParallelism'></a>
 `degreeOfParallelism`
+
 The number of [System.Threading.Tasks.Task](https://docs.microsoft.com/en-us/dotnet/api/System.Threading.Tasks.Task 'System.Threading.Tasks.Task') instances used to update a system in parallel.
 ### Exceptions
 [System.ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentException 'System.ArgumentException')

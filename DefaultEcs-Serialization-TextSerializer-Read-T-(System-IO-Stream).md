@@ -5,10 +5,12 @@ Read an object of type [T](#DefaultEcs-Serialization-TextSerializer-Read-T-(Syst
 ### Type parameters
 <a name='DefaultEcs-Serialization-TextSerializer-Read-T-(System-IO-Stream)-T'></a>
 `T`
+
 The type of the object deserialized.
 ### Parameters
 <a name='DefaultEcs-Serialization-TextSerializer-Read-T-(System-IO-Stream)-stream'></a>
 `stream`
+
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') instance from which the object is to be deserialized.
 ### Returns
 The object deserialized.

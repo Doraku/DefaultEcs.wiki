@@ -5,4 +5,5 @@ Initialize a new instance of the [DefaultEcs.System.WithoutAttribute](./DefaultE
 ### Parameters
 <a name='DefaultEcs-System-WithoutAttribute--ctor(System-Type)-componentType'></a>
 `componentType`
+
 The type of the component to exclude.

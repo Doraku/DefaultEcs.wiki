@@ -5,6 +5,7 @@ Makes it so when given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entit
 ### Parameters
 <a name='DefaultEcs-Entity-SetAsChildOf(DefaultEcs-Entity)-parent'></a>
 `parent`
+
 The [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') which acts as parent.
 ### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')

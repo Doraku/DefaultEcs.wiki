@@ -4,6 +4,7 @@ Represents a base class to process updates on a given [DefaultEcs.EntitySet](./D
 ### Type parameters
 <a name='DefaultEcs-System-AEntitySystem-T--T'></a>
 `T`
+
 The type of the object used as state to update the system.
 ## constructor
 - [#ctor(DefaultEcs.EntitySet)](./DefaultEcs-System-AEntitySystem-T---ctor(DefaultEcs-EntitySet) 'DefaultEcs.System.AEntitySystem&lt;T&gt;.#ctor(DefaultEcs.EntitySet)')

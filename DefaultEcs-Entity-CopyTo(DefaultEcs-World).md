@@ -5,6 +5,7 @@ Creates a copy of current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.En
 ### Parameters
 <a name='DefaultEcs-Entity-CopyTo(DefaultEcs-World)-world'></a>
 `world`
+
 The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instance to which copy current [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') and its components.
 ### Returns
 The created [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') in the given [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World').

@@ -5,6 +5,7 @@ Deserializes a [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instanc
 ### Parameters
 <a name='DefaultEcs-Serialization-BinarySerializer-Deserialize(System-IO-Stream)-stream'></a>
 `stream`
+
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') from which the data will be loaded.
 ### Returns
 The [DefaultEcs.World](./DefaultEcs-World 'DefaultEcs.World') instance loaded.

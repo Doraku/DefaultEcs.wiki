@@ -4,6 +4,7 @@ Represents an helper object used to update a system in parallel.
 ### Type parameters
 <a name='DefaultEcs-System-SystemRunner-T--T'></a>
 `T`
+
 The type of the object used as state to update the system.
 ## constructor
 - [#ctor(System.Int32)](./DefaultEcs-System-SystemRunner-T---ctor(System-Int32) 'DefaultEcs.System.SystemRunner&lt;T&gt;.#ctor(System.Int32)')

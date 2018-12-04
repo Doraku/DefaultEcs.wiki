@@ -5,7 +5,9 @@ Serializes the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity'
 ### Parameters
 <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable-DefaultEcs-Entity-)-stream'></a>
 `stream`
+
 The [System.IO.Stream](https://docs.microsoft.com/en-us/dotnet/api/System.IO.Stream 'System.IO.Stream') in which the data will be saved.
 <a name='DefaultEcs-Serialization-TextSerializer-Serialize(System-IO-Stream-_System-Collections-Generic-IEnumerable-DefaultEcs-Entity-)-entities'></a>
 `entities`
+
 The [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') instances to save.

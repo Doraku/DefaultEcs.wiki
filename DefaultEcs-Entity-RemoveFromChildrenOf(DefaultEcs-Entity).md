@@ -5,6 +5,7 @@ Remove the given [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') fr
 ### Parameters
 <a name='DefaultEcs-Entity-RemoveFromChildrenOf(DefaultEcs-Entity)-parent'></a>
 `parent`
+
 The [DefaultEcs.Entity](./DefaultEcs-Entity 'DefaultEcs.Entity') which acts as parent.
 ### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')
